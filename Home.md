@@ -4,13 +4,16 @@ Welcome to the Notebook Navigator roadmap!
 
 Adding an API so other plugins can access the currently selected folder or tag (#88)
 
-Export classes to Style Settings for user tweaks
+Export classes to Style Settings for user tweaks, such as removing separator lines in slim mode
 
 Setting start folder and homepage (#92)
+
+
 
 ### MID-TERM PRIORITY
 
 Compatibility with supercharged links plugin (#91)
+
 
 
 ### LONG-TERM PRIORITY
