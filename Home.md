@@ -1,10 +1,9 @@
 Welcome to the Notebook Navigator roadmap!
 
+I will update this page once the plugin is released in the community plugin list.
+
 ### SHORT-TERM PRIORITY
 
-Adding an API so other plugins can access the currently selected folder or tag
-
-Export classes to Style Settings for user tweaks, such as removing separator lines in slim mode
 
 <br/>
 
