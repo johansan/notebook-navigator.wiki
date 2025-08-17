@@ -44,3 +44,6 @@ https://github.com/johansan/notebook-navigator/issues/91
 
 Option to Flip Dual Panel Layout - navigation and list pane
 https://github.com/johansan/notebook-navigator/issues/85
+
+Delete tag / Rename tag
+https://github.com/johansan/notebook-navigator/issues/131
