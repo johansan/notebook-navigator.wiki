@@ -47,3 +47,6 @@ https://github.com/johansan/notebook-navigator/issues/85
 
 Delete tag / Rename tag
 https://github.com/johansan/notebook-navigator/issues/131
+
+Auto collapse other folders when expanding one folder
+https://github.com/johansan/notebook-navigator/issues/139
