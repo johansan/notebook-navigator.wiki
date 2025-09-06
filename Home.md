@@ -14,13 +14,13 @@ I will update this page once the plugin is released in the community plugin list
 <br/>
 
 
-### LONG-TERM PRIORITY
+### LOW PRIORITY (DIFFICULT TO IMPLEMENT OR NEED MORE USER FEEDBACK)
+
+Option to Flip Dual Panel Layout (Folder Pane on the Right) (#85)
 
 <br/>
 
 ### BACKLOG
-
-Option to Flip Dual Panel Layout (Folder Pane on the Right) (#85)
 
 [Make wikilinks in preview text clickable](https://github.com/johansan/notebook-navigator/issues/130)
 
