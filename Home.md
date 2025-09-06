@@ -14,13 +14,9 @@ I will update this page once the plugin is released in the community plugin list
 <br/>
 
 
-### LOW PRIORITY (DIFFICULT TO IMPLEMENT OR NEED MORE USER FEEDBACK)
+### LONG-TERM PRIORITY (DIFFICULT TO IMPLEMENT OR NEED MORE USER FEEDBACK)
 
-Option to Flip Dual Panel Layout (Folder Pane on the Right) (#85)
-
-<br/>
-
-### BACKLOG
+[Option to Flip Dual Panel Layout (Folder Pane on the Right)](https://github.com/johansan/notebook-navigator/issues/85)
 
 [Make wikilinks in preview text clickable](https://github.com/johansan/notebook-navigator/issues/130)
 
@@ -29,6 +25,10 @@ Option to Flip Dual Panel Layout (Folder Pane on the Right) (#85)
 [Add extra context for folders that can be rearranged hierarchically by dragging](https://github.com/johansan/notebook-navigator/issues/128)
 
 [Property-based navigation](https://github.com/johansan/notebook-navigator/issues/126)
+
+<br/>
+
+### BACKLOG
 
 [Custom startup folder and "home screen" document when starting up](https://github.com/johansan/notebook-navigator/issues/92)
 
