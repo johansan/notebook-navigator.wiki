@@ -38,6 +38,7 @@ Option to Flip Dual Panel Layout (Folder Pane on the Right) (#85)
 
 [Delete tag / Rename tag](https://github.com/johansan/notebook-navigator/issues/131)
 
-[Auto collapse other folders when expanding one folder](https://github.com/johansan/notebook-navigator/issues/139)
+[Auto collapse other folders when expanding one folder](https://github.com/johansan/notebook-navigator/issues/139)<br>
+[Auto-collapse sibling folders when expanding one](https://github.com/johansan/notebook-navigator/issues/158)
 
 [Provide an option preventing an already open file from being opened in new tab](https://github.com/johansan/notebook-navigator/issues/143)
