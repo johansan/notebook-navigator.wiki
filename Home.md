@@ -45,6 +45,7 @@ Solved these two with another approach: smart collapse and new command.
 
 ### BACKLOG
 
+[CMD/CTRL Click to open in new tab](https://github.com/johansan/notebook-navigator/issues/101)
 
 [Compatibility with supercharged links plugin](https://github.com/johansan/notebook-navigator/issues/91)
 
