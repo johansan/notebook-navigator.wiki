@@ -24,6 +24,7 @@ Navigation
 
 Tags
 - [Delete tag / Rename tag](https://github.com/johansan/notebook-navigator/issues/131)
+- [Click on tag in document to reveal tag in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/177)
 
 Links & Connections
 - [CMD/CTRL Click to open in new tab](https://github.com/johansan/notebook-navigator/issues/101)
