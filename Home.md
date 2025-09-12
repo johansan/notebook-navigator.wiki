@@ -17,7 +17,7 @@ I will update this page once the plugin is released in the community plugin list
 Context (folders, tags)
 - [Add extra context for folders that can be rearranged hierarchically by dragging](https://github.com/johansan/notebook-navigator/issues/128)
 - [Property-based navigation](https://github.com/johansan/notebook-navigator/issues/126)
-- [An interactive pane showing connections within connections, with [[wikilinks]] or #tags](https://github.com/johansan/notebook-navigator/issues/129)
+- [An interactive pane showing connections within connections, with wikilinks or tags](https://github.com/johansan/notebook-navigator/issues/129)
 
 Navigation
 - [Custom startup folder and “home screen” document when starting up](https://github.com/johansan/notebook-navigator/issues/92)
