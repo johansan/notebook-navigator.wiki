@@ -19,6 +19,9 @@ Context (folders, tags)
 - [Property-based navigation](https://github.com/johansan/notebook-navigator/issues/126)
 - [An interactive pane showing connections within connections, with wikilinks or tags](https://github.com/johansan/notebook-navigator/issues/129)
 
+Listpane
+- [Consider adding a file sorting method: manual sorting](https://github.com/johansan/notebook-navigator/issues/197)
+
 Navigation
 - [Custom startup folder and “home screen” document when starting up](https://github.com/johansan/notebook-navigator/issues/92)
 
