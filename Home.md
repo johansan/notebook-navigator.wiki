@@ -21,9 +21,11 @@ Web page
 - [Move documentation from GITHUB to notebooknavigator.com web site](https://github.com/johansan/notebook-navigator/issues/189)
 
 Context (folders, tags)
+- [Bases as third category in left pane, like Apple Notes Smart Folders](https://github.com/johansan/notebook-navigator/issues/204)
 - [Add extra context for folders that can be rearranged hierarchically by dragging](https://github.com/johansan/notebook-navigator/issues/128)
 - [Property-based navigation](https://github.com/johansan/notebook-navigator/issues/126)
 - [An interactive pane showing connections within connections, with wikilinks or tags](https://github.com/johansan/notebook-navigator/issues/129)
+
 
 Startup
 - [Custom startup folder and “home screen” document when starting up](https://github.com/johansan/notebook-navigator/issues/92)
