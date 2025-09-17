@@ -44,6 +44,7 @@ Tags
 Links & Connections
 - [CMD/CTRL Click to open in new tab](https://github.com/johansan/notebook-navigator/issues/101)
 - [Provide an option preventing an already open file from being opened in new tab](https://github.com/johansan/notebook-navigator/issues/143)
+- ["Open with" external program menu option](https://github.com/johansan/notebook-navigator/issues/213)
 
 UX
 - [Option to Flip Dual Panel Layout (Folder Pane on the Right)](https://github.com/johansan/notebook-navigator/issues/85)
