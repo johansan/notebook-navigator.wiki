@@ -52,3 +52,7 @@ UX
 Third party plugin integration
 - [Add hooks in navtree for third party plugins (Hold CMD key on any file in the navigator for preview or open a float editor by using Hover Editor plugin)](https://github.com/johansan/notebook-navigator/issues/173)
 - [Compatibility with supercharged links plugin](https://github.com/johansan/notebook-navigator/issues/91)
+
+### THINGS TO KEEP AN EYE OUT FOR
+
+[Enabling Cards workspace in theme AnuPpucin can cause artifacts to the Obsidian window border when NN plugin is loaded](https://github.com/johansan/notebook-navigator/issues/210)
