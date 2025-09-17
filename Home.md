@@ -4,15 +4,21 @@ I will update this page once the plugin is released in the community plugin list
 
 ### SHORT-TERM PRIORITY
 
+[CANVA and BASE files as folder notes](https://github.com/johansan/notebook-navigator/issues/185)
+
 
 <br/>
 
 ### MID-TERM PRIORITY
 
+[Make NN always start in a specific folder or root folder](https://github.com/johansan/notebook-navigator/issues/186)
 
 <br/>
 
 ### USER FEATURE REQUESTS (IN NO SPECIAL ORDER)
+
+Web page
+- [Move documentation from GITHUB to notebooknavigator.com web site](https://github.com/johansan/notebook-navigator/issues/189)
 
 Context (folders, tags)
 - [Add extra context for folders that can be rearranged hierarchically by dragging](https://github.com/johansan/notebook-navigator/issues/128)
