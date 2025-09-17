@@ -11,7 +11,7 @@ I will update this page once the plugin is released in the community plugin list
 
 ### MID-TERM PRIORITY
 
-[Make NN always start in a specific folder or root folder](https://github.com/johansan/notebook-navigator/issues/186)
+
 
 <br/>
 
@@ -25,11 +25,15 @@ Context (folders, tags)
 - [Property-based navigation](https://github.com/johansan/notebook-navigator/issues/126)
 - [An interactive pane showing connections within connections, with wikilinks or tags](https://github.com/johansan/notebook-navigator/issues/129)
 
+Startup
+- [Custom startup folder and “home screen” document when starting up](https://github.com/johansan/notebook-navigator/issues/92)
+- [Make NN always start in a specific folder or root folder](https://github.com/johansan/notebook-navigator/issues/186)
+
+Navigation pane
+- [Show note preview like the built-in file explorer](https://github.com/johansan/notebook-navigator/issues/191)
+
 Listpane
 - [Consider adding a file sorting method: manual sorting](https://github.com/johansan/notebook-navigator/issues/197)
-
-Navigation
-- [Custom startup folder and “home screen” document when starting up](https://github.com/johansan/notebook-navigator/issues/92)
 
 Tags
 - [Delete tag / Rename tag](https://github.com/johansan/notebook-navigator/issues/131)
