@@ -4,7 +4,6 @@ I will update this page once the plugin is released in the community plugin list
 
 ### SHORT-TERM PRIORITY
 
-[CANVA and BASE files as folder notes](https://github.com/johansan/notebook-navigator/issues/185)
 
 
 <br/>
@@ -18,14 +17,12 @@ I will update this page once the plugin is released in the community plugin list
 ### USER FEATURE REQUESTS (IN NO SPECIAL ORDER)
 
 Web page
-- [Move documentation from GITHUB to notebooknavigator.com web site](https://github.com/johansan/notebook-navigator/issues/189)
 
-Context (folders, tags)
+Context (folders, tags, x)
 - [Bases as third category in left pane, like Apple Notes Smart Folders](https://github.com/johansan/notebook-navigator/issues/204)
 - [Add extra context for folders that can be rearranged hierarchically by dragging](https://github.com/johansan/notebook-navigator/issues/128)
 - [Property-based navigation](https://github.com/johansan/notebook-navigator/issues/126)
 - [An interactive pane showing connections within connections, with wikilinks or tags](https://github.com/johansan/notebook-navigator/issues/129)
-
 
 Startup
 - [Custom startup folder and “home screen” document when starting up](https://github.com/johansan/notebook-navigator/issues/92)
@@ -34,18 +31,15 @@ Startup
 Navigation pane
 - [Show note preview like the built-in file explorer](https://github.com/johansan/notebook-navigator/issues/191)
 - [Show tag count next to "Tags" and "Favorites"](https://github.com/johansan/notebook-navigator/issues/217)
+- ["Open with" external program menu option](https://github.com/johansan/notebook-navigator/issues/213)
 
-Listpane
+List pane
 - [Consider adding a file sorting method: manual sorting](https://github.com/johansan/notebook-navigator/issues/197)
+- [Provide an option preventing an already open file from being opened in new tab](https://github.com/johansan/notebook-navigator/issues/143)
 
 Tags
 - [Delete tag / Rename tag](https://github.com/johansan/notebook-navigator/issues/131)
-- [Click on tag in document to reveal tag in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/177)
-
-Links & Connections
-- [CMD/CTRL Click to open in new tab](https://github.com/johansan/notebook-navigator/issues/101)
-- [Provide an option preventing an already open file from being opened in new tab](https://github.com/johansan/notebook-navigator/issues/143)
-- ["Open with" external program menu option](https://github.com/johansan/notebook-navigator/issues/213)
+- [Click on tag in editor window to reveal tag in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/177)
 
 UX
 - [Option to Flip Dual Panel Layout (Folder Pane on the Right)](https://github.com/johansan/notebook-navigator/issues/85)
@@ -57,4 +51,16 @@ Third party plugin integration
 
 ### THINGS TO KEEP AN EYE OUT FOR
 
-[Enabling Cards workspace in theme AnuPpucin can cause artifacts to the Obsidian window border when NN plugin is loaded](https://github.com/johansan/notebook-navigator/issues/210)
+[Enabling Cards workspace in theme AnuPpucin can cause artifacts to the Obsidian window border when NN plugin is loaded and Obsidian use transparency](https://github.com/johansan/notebook-navigator/issues/210)
+
+### FIXED (here you can see what I did recently)
+
+Navigation pane
+- [CANVA and BASE files as folder notes](https://github.com/johansan/notebook-navigator/issues/185)
+
+Web page
+- [Move documentation from GITHUB to notebooknavigator.com web site](https://github.com/johansan/notebook-navigator/issues/189)
+
+List pane
+- [CMD/CTRL Click to open in new tab](https://github.com/johansan/notebook-navigator/issues/101)
+
