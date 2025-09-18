@@ -4,7 +4,7 @@ I will update this page once the plugin is released in the community plugin list
 
 ### SHORT-TERM PRIORITY
 
-
+<img width="600" height="315" alt="image" src="https://github.com/user-attachments/assets/fd523a3a-cfdd-4853-aec5-d1ecb30f6563" />
 
 <br/>
 
