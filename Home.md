@@ -33,6 +33,7 @@ Startup
 
 Navigation pane
 - [Show note preview like the built-in file explorer](https://github.com/johansan/notebook-navigator/issues/191)
+- [Show tag count next to "Tags" and "Favorites"](https://github.com/johansan/notebook-navigator/issues/217)
 
 Listpane
 - [Consider adding a file sorting method: manual sorting](https://github.com/johansan/notebook-navigator/issues/197)
