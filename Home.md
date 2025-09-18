@@ -43,6 +43,7 @@ Tags
 - [Click on tag in editor window to reveal tag in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/177)
 
 UX
+- [Support vertical splitting of file and folder panes](https://github.com/johansan/notebook-navigator/issues/227)
 - [Option to Flip Dual Panel Layout (Folder Pane on the Right)](https://github.com/johansan/notebook-navigator/issues/85)
 - [Make wikilinks in preview text clickable](https://github.com/johansan/notebook-navigator/issues/130)
 
