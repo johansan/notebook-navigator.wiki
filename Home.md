@@ -32,6 +32,7 @@ Navigation pane
 - [Show note preview like the built-in file explorer](https://github.com/johansan/notebook-navigator/issues/191)
 - [Show tag count next to "Tags" and "Favorites"](https://github.com/johansan/notebook-navigator/issues/217)
 - ["Open with" external program menu option](https://github.com/johansan/notebook-navigator/issues/213)
+- [Undo move and tag changes with ctrl+z](https://github.com/johansan/notebook-navigator/issues/223)
 
 List pane
 - [Consider adding a file sorting method: manual sorting](https://github.com/johansan/notebook-navigator/issues/197)
