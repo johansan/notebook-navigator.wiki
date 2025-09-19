@@ -37,6 +37,7 @@ Navigation pane
 List pane
 - [Consider adding a file sorting method: manual sorting](https://github.com/johansan/notebook-navigator/issues/197)
 - [Provide an option preventing an already open file from being opened in new tab](https://github.com/johansan/notebook-navigator/issues/143)
+- [Display file size in the list pane](https://github.com/johansan/notebook-navigator/issues/235)
 
 Tags
 - [Delete tag / Rename tag](https://github.com/johansan/notebook-navigator/issues/131)
