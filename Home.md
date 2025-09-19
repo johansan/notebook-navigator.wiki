@@ -10,7 +10,9 @@ I will update this page once the plugin is released in the community plugin list
 
 ### MID-TERM PRIORITY
 
-
+**Make a new third context where folders can be added, removed and rearranged using drag and drop**
+- [Pin folder top of navigation pane](https://github.com/johansan/notebook-navigator/issues/228#issuecomment-3312921376)
+- [Add extra context for folders that can be rearranged hierarchically by dragging](https://github.com/johansan/notebook-navigator/issues/128)
 
 <br/>
 
@@ -20,7 +22,6 @@ Web page
 
 Context (folders, tags, x)
 - [Bases as third category in left pane, like Apple Notes Smart Folders](https://github.com/johansan/notebook-navigator/issues/204)
-- [Add extra context for folders that can be rearranged hierarchically by dragging](https://github.com/johansan/notebook-navigator/issues/128)
 - [Property-based navigation](https://github.com/johansan/notebook-navigator/issues/126)
 - [An interactive pane showing connections within connections, with wikilinks or tags](https://github.com/johansan/notebook-navigator/issues/129)
 
