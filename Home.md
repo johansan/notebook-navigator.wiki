@@ -48,6 +48,7 @@ UX
 - [Support vertical splitting of file and folder panes](https://github.com/johansan/notebook-navigator/issues/227)
 - [Option to Flip Dual Panel Layout (Folder Pane on the Right)](https://github.com/johansan/notebook-navigator/issues/85)
 - [Make wikilinks in preview text clickable](https://github.com/johansan/notebook-navigator/issues/130)
+- [Make text font size themable](https://github.com/johansan/notebook-navigator/issues/230)
 
 Third party plugin integration
 - [Add hooks in navtree for third party plugins (Hold CMD key on any file in the navigator for preview or open a float editor by using Hover Editor plugin)](https://github.com/johansan/notebook-navigator/issues/173)
