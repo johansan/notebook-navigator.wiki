@@ -43,6 +43,7 @@ List pane
 - [Keyboard navigation - open notes with ENTER](https://github.com/johansan/notebook-navigator/issues/233)
 
 Tags
+- [Rename tag](https://github.com/johansan/notebook-navigator/issues/245)
 - [Delete tag / Rename tag](https://github.com/johansan/notebook-navigator/issues/131)
 - [Click on tag in editor window to reveal tag in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/177)
 
