@@ -4,8 +4,6 @@ I will update this page once the plugin is released in the community plugin list
 
 ### SHORT-TERM PRIORITY
 
-<img width="600" height="315" alt="image" src="https://github.com/user-attachments/assets/fd523a3a-cfdd-4853-aec5-d1ecb30f6563" />
-
 <br/>
 
 ### MID-TERM PRIORITY
@@ -34,6 +32,9 @@ Navigation pane
 - [Show tag count next to "Tags" and "Favorites"](https://github.com/johansan/notebook-navigator/issues/217)
 - ["Open with" external program menu option](https://github.com/johansan/notebook-navigator/issues/213)
 - [Undo move and tag changes with ctrl+z](https://github.com/johansan/notebook-navigator/issues/223)
+
+Folder notes
+- [Convert note into folder with foldernote](https://github.com/johansan/notebook-navigator/issues/237)
 
 List pane
 - [Consider adding a file sorting method: manual sorting](https://github.com/johansan/notebook-navigator/issues/197)
