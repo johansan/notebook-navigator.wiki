@@ -4,6 +4,8 @@ I will update this page once the plugin is released in the community plugin list
 
 ### SHORT-TERM PRIORITY
 
+Shortcuts
+
 <br/>
 
 ### MID-TERM PRIORITY
