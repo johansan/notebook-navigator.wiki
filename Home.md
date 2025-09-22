@@ -5,14 +5,12 @@ I will update this page once the plugin is released in the community plugin list
 ### SHORT-TERM PRIORITY
 
 Shortcuts
+- [Pin folder top of navigation pane](https://github.com/johansan/notebook-navigator/issues/228#issuecomment-3312921376)
+- [Add extra context for folders that can be rearranged hierarchically by dragging](https://github.com/johansan/notebook-navigator/issues/128)
 
 <br/>
 
 ### MID-TERM PRIORITY
-
-**Make a new third context where folders can be added, removed and rearranged using drag and drop**
-- [Pin folder top of navigation pane](https://github.com/johansan/notebook-navigator/issues/228#issuecomment-3312921376)
-- [Add extra context for folders that can be rearranged hierarchically by dragging](https://github.com/johansan/notebook-navigator/issues/128)
 
 <br/>
 
