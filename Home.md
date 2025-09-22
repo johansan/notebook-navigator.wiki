@@ -24,7 +24,6 @@ Context (folders, tags, x)
 - [An interactive pane showing connections within connections, with wikilinks or tags](https://github.com/johansan/notebook-navigator/issues/129)
 
 Startup
-- [Custom startup folder and “home screen” document when starting up](https://github.com/johansan/notebook-navigator/issues/92)
 - [Make NN always start in a specific folder or root folder](https://github.com/johansan/notebook-navigator/issues/186)
 
 Navigation pane
@@ -37,8 +36,8 @@ Folder notes
 - [Convert note into folder with foldernote](https://github.com/johansan/notebook-navigator/issues/237)
 
 List pane
-- [Consider adding a file sorting method: manual sorting](https://github.com/johansan/notebook-navigator/issues/197)
-- [Provide an option preventing an already open file from being opened in new tab](https://github.com/johansan/notebook-navigator/issues/143)
+- [Manual file sorting](https://github.com/johansan/notebook-navigator/issues/197)
+- [Prevent an already open file from being opened in new tab](https://github.com/johansan/notebook-navigator/issues/143)
 - [Display file size in the list pane](https://github.com/johansan/notebook-navigator/issues/235)
 - [Keyboard navigation - open notes with ENTER](https://github.com/johansan/notebook-navigator/issues/233)
 - [Ignore first line of note text in text preview](https://github.com/johansan/notebook-navigator/issues/249)
@@ -68,6 +67,9 @@ Third party plugin integration
 [Enabling Cards workspace in theme AnuPpucin can cause artifacts to the Obsidian window border when NN plugin is loaded and Obsidian use transparency](https://github.com/johansan/notebook-navigator/issues/210)
 
 ### FIXED (here you can see what I did recently)
+
+Startup
+- [Custom startup folder and “home screen” document when starting up](https://github.com/johansan/notebook-navigator/issues/92)
 
 Navigation pane
 - [CANVA and BASE files as folder notes](https://github.com/johansan/notebook-navigator/issues/185)
