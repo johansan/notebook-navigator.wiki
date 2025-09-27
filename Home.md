@@ -55,6 +55,7 @@ UX
 - [Make text font size themable](https://github.com/johansan/notebook-navigator/issues/230)
 - [Show Page Preview on hover](https://github.com/johansan/notebook-navigator/issues/232)
 - [Auto hide list pane when clicking in main view](https://github.com/johansan/notebook-navigator/issues/246)
+- [Import custom SVG icons](https://github.com/johansan/notebook-navigator/issues/261)
 
 Keyboard
 -[Vim keybindings for navigation/file manipulation](https://github.com/johansan/notebook-navigator/issues/250)
