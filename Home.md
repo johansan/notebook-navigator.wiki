@@ -41,6 +41,7 @@ List pane
 - [Display file size in the list pane](https://github.com/johansan/notebook-navigator/issues/235)
 - [Keyboard navigation - open notes with ENTER](https://github.com/johansan/notebook-navigator/issues/233)
 - [Ignore first line of note text in text preview](https://github.com/johansan/notebook-navigator/issues/249)
+- [Customize height of file preview cards](https://github.com/johansan/notebook-navigator/issues/262)
 
 Tags
 - [Rename tag](https://github.com/johansan/notebook-navigator/issues/245)
