@@ -16,6 +16,10 @@ Shortcuts
 
 ### USER FEATURE REQUESTS (IN NO SPECIAL ORDER)
 
+Obsidian DOM hacks - hacking into the Obsidian editor
+- [Keep tags shown in the editor the same color as tags in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/280)
+- [Hook into Obsidian breadcrumbs change links to Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/277)
+
 Web page
 
 Context (folders, tags, x)
