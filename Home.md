@@ -35,6 +35,7 @@ Navigation pane
 - [Show tag count next to "Tags" and "Favorites"](https://github.com/johansan/notebook-navigator/issues/217)
 - ["Open with" external program menu option](https://github.com/johansan/notebook-navigator/issues/213)
 - [Undo move and tag changes with ctrl+z](https://github.com/johansan/notebook-navigator/issues/223)
+- [Custom Icons From SVG Images](https://github.com/johansan/notebook-navigator/issues/284)
 
 Folder notes
 - [Convert note into folder with foldernote](https://github.com/johansan/notebook-navigator/issues/237)
