@@ -14,6 +14,10 @@ Shortcuts
 
 <br/>
 
+### OBSIDIAN INTEGRATION
+
+- [Show NN tag colors in tags showing in Obsidian editor](https://github.com/johansan/notebook-navigator/issues/287)
+
 ### USER FEATURE REQUESTS (IN NO SPECIAL ORDER)
 
 Obsidian DOM hacks - hacking into the Obsidian editor
@@ -36,6 +40,8 @@ Navigation pane
 - ["Open with" external program menu option](https://github.com/johansan/notebook-navigator/issues/213)
 - [Undo move and tag changes with ctrl+z](https://github.com/johansan/notebook-navigator/issues/223)
 - [Custom Icons From SVG Images](https://github.com/johansan/notebook-navigator/issues/284)
+- [Add default sorting setting for top-level and sub-folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/290)
+- [Add multi-select support for folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/291)
 
 Folder notes
 - [Convert note into folder with foldernote](https://github.com/johansan/notebook-navigator/issues/237)
