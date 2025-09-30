@@ -44,6 +44,7 @@ Navigation pane
 - [Add multi-select support for folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/291)
 - [Add color-based folder search/filtering system (like file tags, only for folders)](https://github.com/johansan/notebook-navigator/issues/292)
 - [Add omnisearch/filter functionality to folder / tag navigation pane](https://github.com/johansan/notebook-navigator/issues/293)
+- [Add visual separators between folder](https://github.com/johansan/notebook-navigator/issues/302)
 
 Folder notes
 - [Convert note into folder with foldernote](https://github.com/johansan/notebook-navigator/issues/237)
