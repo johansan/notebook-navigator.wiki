@@ -22,8 +22,8 @@ Shortcuts
 
 Obsidian DOM hacks - hacking into the Obsidian editor
 - [Keep tags shown in the editor the same color as tags in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/280)
-- [Hook into Obsidian breadcrumbs change links to Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/277)
-
+- [Hook into Obsidian breadcrumbs - Change so links open with Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/277)
+- [Click on Obsidian breadcrumbs to take you to Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/306)
 Web page
 
 Context (folders, tags, x)
@@ -56,11 +56,16 @@ List pane
 - [Keyboard navigation - open notes with ENTER](https://github.com/johansan/notebook-navigator/issues/233)
 - [Ignore first line of note text in text preview](https://github.com/johansan/notebook-navigator/issues/249)
 - [Customize height of file preview cards](https://github.com/johansan/notebook-navigator/issues/262)
+- [Add global setting to default all file views in SLIM appearance](https://github.com/johansan/notebook-navigator/issues/289)
+
+Search
+- [New command: Filter by tags in current note](https://github.com/johansan/notebook-navigator/issues/298)
 
 Tags
 - [Rename tag](https://github.com/johansan/notebook-navigator/issues/245)
 - [Delete tag / Rename tag](https://github.com/johansan/notebook-navigator/issues/131)
 - [Click on tag in editor window to reveal tag in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/177)
+- [List pane: Filtering the files/notes in list pane by tags resp. tag tree populated by the tags inside the notes of the list](https://github.com/johansan/notebook-navigator/issues/313)
 
 UX
 - [Support vertical splitting of file and folder panes](https://github.com/johansan/notebook-navigator/issues/227)
