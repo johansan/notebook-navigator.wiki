@@ -57,6 +57,7 @@ List pane
 - [Ignore first line of note text in text preview](https://github.com/johansan/notebook-navigator/issues/249)
 - [Customize height of file preview cards](https://github.com/johansan/notebook-navigator/issues/262)
 - [Add global setting to default all file views in SLIM appearance](https://github.com/johansan/notebook-navigator/issues/289)
+- [Render image previews from image URLs in properties](https://github.com/johansan/notebook-navigator/issues/322)
 
 Search
 - [New command: Filter by tags in current note](https://github.com/johansan/notebook-navigator/issues/298)
