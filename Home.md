@@ -67,6 +67,7 @@ Tags
 - [Delete tag / Rename tag](https://github.com/johansan/notebook-navigator/issues/131)
 - [Click on tag in editor window to reveal tag in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/177)
 - [List pane: Filtering the files/notes in list pane by tags resp. tag tree populated by the tags inside the notes of the list](https://github.com/johansan/notebook-navigator/issues/313)
+- [Re-use the code from Tags Overview plugin](https://github.com/johansan/notebook-navigator/issues/311)
 
 UX
 - [Support vertical splitting of file and folder panes](https://github.com/johansan/notebook-navigator/issues/227)
@@ -76,6 +77,9 @@ UX
 - [Show Page Preview on hover](https://github.com/johansan/notebook-navigator/issues/232)
 - [Auto hide list pane when clicking in main view](https://github.com/johansan/notebook-navigator/issues/246)
 - [Import custom SVG icons](https://github.com/johansan/notebook-navigator/issues/261)
+
+Settings
+- [Tabbed or folded settings sections to ease navigation](https://github.com/johansan/notebook-navigator/issues/319)
 
 Keyboard
 -[Vim keybindings for navigation/file manipulation](https://github.com/johansan/notebook-navigator/issues/250)
