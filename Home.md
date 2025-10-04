@@ -2,6 +2,16 @@ Welcome to the Notebook Navigator roadmap!
 
 I will update this page once the plugin is released in the community plugin list.
 
+### Design Philosophy: File Before App
+
+Notebook Navigator follows a "file before app" principle: if the plugin disappears tomorrow, your vault should remain fully functional and your organizational work shouldn't be lost. This is why features like custom icons, colors, and other metadata can be read and written directly to and from your notes' frontmatter rather than stored in plugin settings. Your files own the data, not the application layer. If you switch to a different tool, script your own workflow, or the plugin becomes unmaintained, everything you've configured: every icon, every color, every piece of metadata, travels with your markdown files.
+
+**This philosophy makes me very cautious about adding features that exist only as a layer in plugin settings**, such as manual sort orders, icon assignment rules, or metadata that lives in a separate database.
+
+While these features can be convenient, they create lock-in and fragility. I believe the right approach is to use frontmatter properties (which you can query, script, and manipulate with any tool) rather than building parallel systems that trap your organizational decisions inside application-specific storage.
+
+When considering feature requests, please keep this principle in mind: does this feature respect the longevity and portability of your files, or does it create dependency on the plugin itself?
+
 ### SHORT-TERM PRIORITY
 
 Shortcuts
