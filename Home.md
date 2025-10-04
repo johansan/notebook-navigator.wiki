@@ -1,14 +1,5 @@
 Welcome to the Notebook Navigator roadmap!
 
-### Design Philosophy: File Before App
-
-Notebook Navigator follows a "file before app" principle: if the plugin disappears tomorrow, your vault should remain fully functional and your organizational work shouldn't be lost. This is why features like custom icons, colors, and other metadata can be read and written directly to and from your notes' frontmatter rather than stored in plugin settings. Your files own the data, not the application layer. If you switch to a different tool, script your own workflow, or the plugin becomes unmaintained, everything you've configured: every icon, every color, every piece of metadata, travels with your markdown files.
-
-**This philosophy makes me very cautious about adding features that exist only as a layer in plugin settings**, such as manual sort orders, icon assignment rules, or metadata that lives in a separate database.
-
-While these features can be convenient, they create lock-in and fragility. I believe the right approach is to use frontmatter properties (which you can query, script, and manipulate with any tool) rather than building parallel systems that trap your organizational decisions inside application-specific storage.
-
-When considering feature requests, please keep this principle in mind: does this feature respect the longevity and portability of your files, or does it create dependency on the plugin itself?
 
 ### SHORT-TERM PRIORITY
 
@@ -77,7 +68,7 @@ Tags
 - [List pane: Filtering the files/notes in list pane by tags resp. tag tree populated by the tags inside the notes of the list](https://github.com/johansan/notebook-navigator/issues/313)
 - [Re-use the code from Tags Overview plugin](https://github.com/johansan/notebook-navigator/issues/311)
 
-UX
+UX - Look and feel
 - [Support vertical splitting of file and folder panes](https://github.com/johansan/notebook-navigator/issues/227)
 - [Option to Flip Dual Panel Layout (Folder Pane on the Right)](https://github.com/johansan/notebook-navigator/issues/85)
 - [Make wikilinks in preview text clickable](https://github.com/johansan/notebook-navigator/issues/130)
@@ -85,6 +76,7 @@ UX
 - [Show Page Preview on hover](https://github.com/johansan/notebook-navigator/issues/232)
 - [Auto hide list pane when clicking in main view](https://github.com/johansan/notebook-navigator/issues/246)
 - [Import custom SVG icons](https://github.com/johansan/notebook-navigator/issues/261)
+- [Make navpane and filelist have same background color on desktop in single pane mode](https://github.com/johansan/notebook-navigator/issues/312)
 
 Settings
 - [Tabbed or folded settings sections to ease navigation](https://github.com/johansan/notebook-navigator/issues/319)
