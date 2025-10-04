@@ -57,6 +57,7 @@ List pane
 - [Customize height of file preview cards](https://github.com/johansan/notebook-navigator/issues/262)
 - [Add global setting to default all file views in SLIM appearance](https://github.com/johansan/notebook-navigator/issues/289)
 - [Render image previews from image URLs in properties](https://github.com/johansan/notebook-navigator/issues/322)
+- [Allow Manual Sort in Subfolders / Favorites / Notes](https://github.com/johansan/notebook-navigator/issues/328)
 
 Search
 - [New command: Filter by tags in current note](https://github.com/johansan/notebook-navigator/issues/298)
