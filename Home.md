@@ -1,7 +1,5 @@
 Welcome to the Notebook Navigator roadmap!
 
-I will update this page once the plugin is released in the community plugin list.
-
 ### Design Philosophy: File Before App
 
 Notebook Navigator follows a "file before app" principle: if the plugin disappears tomorrow, your vault should remain fully functional and your organizational work shouldn't be lost. This is why features like custom icons, colors, and other metadata can be read and written directly to and from your notes' frontmatter rather than stored in plugin settings. Your files own the data, not the application layer. If you switch to a different tool, script your own workflow, or the plugin becomes unmaintained, everything you've configured: every icon, every color, every piece of metadata, travels with your markdown files.
