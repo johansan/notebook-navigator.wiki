@@ -47,6 +47,7 @@ Navigation pane
 
 Folder notes
 - [Convert note into folder with foldernote](https://github.com/johansan/notebook-navigator/issues/237)
+- [Make folder notes templatable](https://github.com/johansan/notebook-navigator/issues/343)
 
 List pane
 - [Manual file sorting](https://github.com/johansan/notebook-navigator/issues/197)
