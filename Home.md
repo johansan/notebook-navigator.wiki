@@ -63,6 +63,7 @@ List pane
 
 Search
 - [New command: Filter by tags in current note](https://github.com/johansan/notebook-navigator/issues/298)
+- [Better tag filtering in list pane (like in Bear app)](https://github.com/johansan/notebook-navigator/issues/341)
 
 Tags
 - [Rename tag](https://github.com/johansan/notebook-navigator/issues/245)
