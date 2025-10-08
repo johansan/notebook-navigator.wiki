@@ -42,8 +42,12 @@ Navigation pane
 - [Add default sorting setting for top-level and sub-folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/290)
 - [Add multi-select support for folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/291)
 - [Add color-based folder search/filtering system (like file tags, only for folders)](https://github.com/johansan/notebook-navigator/issues/292)
+
+Folders
 - [Add omnisearch/filter functionality to folder / tag navigation pane](https://github.com/johansan/notebook-navigator/issues/293)
 - [Add visual separators between folder](https://github.com/johansan/notebook-navigator/issues/302)
+- [Provide a way to have dividers in the navigation pane to visually separate groups of folders](https://github.com/johansan/notebook-navigator/issues/361)
+
 
 Folder notes
 - [Convert note into folder with foldernote](https://github.com/johansan/notebook-navigator/issues/237)
