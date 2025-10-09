@@ -77,6 +77,7 @@ Tags
 - [List pane: Filtering the files/notes in list pane by tags resp. tag tree populated by the tags inside the notes of the list](https://github.com/johansan/notebook-navigator/issues/313)
 - [Re-use the code from Tags Overview plugin](https://github.com/johansan/notebook-navigator/issues/311)
 - [Create note inside a tag with "New note" button just like inside a folder](https://github.com/johansan/notebook-navigator/issues/344)
+- [Allow tag selection to filter the current folder view](https://github.com/johansan/notebook-navigator/issues/364)
 
 UX - Look and feel
 - [Support vertical splitting of file and folder panes](https://github.com/johansan/notebook-navigator/issues/227)
