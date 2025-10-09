@@ -69,6 +69,7 @@ Notes
 Search
 - [New command: Filter by tags in current note](https://github.com/johansan/notebook-navigator/issues/298)
 - [Better tag filtering in list pane (like in Bear app)](https://github.com/johansan/notebook-navigator/issues/341)
+- ["Search for file" to send a note to obsidian search plugin](https://github.com/johansan/notebook-navigator/issues/342)
 
 Tags
 - [Rename tag](https://github.com/johansan/notebook-navigator/issues/245)
