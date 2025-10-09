@@ -1,5 +1,8 @@
 Welcome to the Notebook Navigator roadmap!
 
+### Features that will not be added
+
+- I will not make NN look like the built-in explorer mixing folders and files in the same pane. If you have certain files that you must see in your navigation pane you can pin them to the Shortcuts section on top. 
 
 ### SHORT-TERM PRIORITY
 
