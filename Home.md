@@ -6,9 +6,6 @@ Welcome to the Notebook Navigator roadmap!
 
 ### SHORT-TERM PRIORITY
 
-Shortcuts
-- [Pin folder top of navigation pane](https://github.com/johansan/notebook-navigator/issues/228#issuecomment-3312921376)
-- [Add extra context for folders that can be rearranged hierarchically by dragging](https://github.com/johansan/notebook-navigator/issues/128)
 
 <br/>
 
@@ -108,6 +105,10 @@ Third party plugin integration
 [Enabling Cards workspace in theme AnuPpucin can cause artifacts to the Obsidian window border when NN plugin is loaded and Obsidian use transparency](https://github.com/johansan/notebook-navigator/issues/210)
 
 ### FIXED (here you can see what I did recently)
+
+Shortcuts
+- [Pin folder top of navigation pane](https://github.com/johansan/notebook-navigator/issues/228#issuecomment-3312921376)
+- [Add extra context for folders that can be rearranged hierarchically by dragging](https://github.com/johansan/notebook-navigator/issues/128)
 
 Startup
 - [Custom startup folder and “home screen” document when starting up](https://github.com/johansan/notebook-navigator/issues/92)
