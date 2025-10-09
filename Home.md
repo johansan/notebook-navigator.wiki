@@ -15,14 +15,13 @@ Welcome to the Notebook Navigator roadmap!
 ### OBSIDIAN INTEGRATION - Will not implement
 
 - [Show NN tag colors in tags showing in Obsidian editor](https://github.com/johansan/notebook-navigator/issues/287)
-
-### USER FEATURE REQUESTS (IN NO SPECIAL ORDER)
-
-Obsidian DOM hacks - hacking into the Obsidian editor
 - [Keep tags shown in the editor the same color as tags in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/280)
 - [Hook into Obsidian breadcrumbs - Change so links open with Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/277)
 - [Click on Obsidian breadcrumbs to take you to Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/306)
-Web page
+
+<br/>
+
+### USER FEATURE REQUESTS (IN NO SPECIAL ORDER)
 
 Context (folders, tags, x)
 - [Bases as third category in left pane, like Apple Notes Smart Folders](https://github.com/johansan/notebook-navigator/issues/204)
