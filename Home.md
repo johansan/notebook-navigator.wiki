@@ -23,6 +23,10 @@ Welcome to the Notebook Navigator roadmap!
 
 ### USER FEATURE REQUESTS (IN NO SPECIAL ORDER)
 
+API Integrations with other plugins
+- [Expose API functions to allow integration with folder items sorting providers (e.g. Custom File Explorer sorting plugin)](https://github.com/johansan/notebook-navigator/issues/286)
+
+
 Context (folders, tags, x)
 - [Bases as third category in left pane, like Apple Notes Smart Folders](https://github.com/johansan/notebook-navigator/issues/204)
 - [Property-based navigation](https://github.com/johansan/notebook-navigator/issues/126)
