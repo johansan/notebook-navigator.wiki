@@ -21,6 +21,7 @@ Welcome to the Notebook Navigator roadmap!
 
 API Integrations with other plugins
 - [Expose API functions to allow integration with folder items sorting providers (e.g. Custom File Explorer sorting plugin)](https://github.com/johansan/notebook-navigator/issues/286)
+- [Add Excalidraw Featured Image Support](https://github.com/johansan/notebook-navigator/issues/384)
 
 
 Context (folders, tags, x)
