@@ -2,8 +2,9 @@ Welcome to the Notebook Navigator roadmap!
 
 ### Features that will not be added
 
-- I will not make NN look like the built-in explorer mixing folders and files in the same pane. If you have certain files that you must see in your navigation pane you can pin them to the Shortcuts section on top. 
-- I also will not implement features that hack into the Obsidian editor using monkey-patching or DOM-hacks.
+- I will not make NN look like the built-in explorer **mixing folders and files in the same pane**. If you have certain files that you must see in your navigation pane you can pin them to the Shortcuts section on top. 
+- I also will not implement features that hack into the Obsidian editor using **monkey-patching** or **DOM-hacks**.
+- **Excalidraw previews** - if you want Excalidraw-previews I recommend you contact the plugin author and ask him to save the document as PNG images in your Obsidian resources folder, and then saves that filename as property. Should be easy for him, and would make it very easy to add Excalidraw previews to NN. Before that adding support for Excalidraw previews is not technically possible in a way that fits into the NN architecture.
 
 <br/>
 
