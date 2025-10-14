@@ -94,6 +94,7 @@ UX - Look and feel
 - [Auto hide list pane when clicking in main view](https://github.com/johansan/notebook-navigator/issues/246)
 - [Import custom SVG icons](https://github.com/johansan/notebook-navigator/issues/261)
 - [Make navpane and filelist have same background color on desktop in single pane mode](https://github.com/johansan/notebook-navigator/issues/312)
+- [Have a optional section with 'open notes'](https://github.com/johansan/notebook-navigator/issues/381)
 
 Settings
 - [Tabbed or folded settings sections to ease navigation](https://github.com/johansan/notebook-navigator/issues/319)
