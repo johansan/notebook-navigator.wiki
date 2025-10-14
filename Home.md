@@ -55,6 +55,7 @@ Folder notes
 - [Convert note into folder with foldernote](https://github.com/johansan/notebook-navigator/issues/237)
 - [Make folder notes templatable](https://github.com/johansan/notebook-navigator/issues/343)
 - [Make folder notes show in subfolders even when show descendants is off](https://github.com/johansan/notebook-navigator/issues/288)
+- [Support folder notes in parent folder](https://github.com/johansan/notebook-navigator/issues/387)
 
 List pane
 - [Manual file sorting](https://github.com/johansan/notebook-navigator/issues/197)
