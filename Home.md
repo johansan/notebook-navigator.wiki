@@ -8,11 +8,6 @@ Welcome to the Notebook Navigator roadmap!
 
 <br/>
 
-### Next in queue
-
-
-<br/>
-
 ### OBSIDIAN INTEGRATION - Will not implement
 
 - [Show NN tag colors in tags showing in Obsidian editor](https://github.com/johansan/notebook-navigator/issues/287)
