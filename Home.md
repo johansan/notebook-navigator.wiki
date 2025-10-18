@@ -94,6 +94,7 @@ UX - Look and feel
 - [Import custom SVG icons](https://github.com/johansan/notebook-navigator/issues/261)
 - [Make navpane and filelist have same background color on desktop in single pane mode](https://github.com/johansan/notebook-navigator/issues/312)
 - [Have a optional section with 'open notes'](https://github.com/johansan/notebook-navigator/issues/381)
+- [Show/hide/rearrange toolbar buttons](https://github.com/johansan/notebook-navigator/issues/408)
 
 Settings
 - [Tabbed or folded settings sections to ease navigation](https://github.com/johansan/notebook-navigator/issues/319)
