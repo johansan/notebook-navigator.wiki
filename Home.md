@@ -44,6 +44,7 @@ Navigation pane
 
 Icons
 - [Add Icon pack Dashboard Icons](https://github.com/johansan/notebook-navigator/issues/396)
+- [Add Icon pack selfhst/icons](https://github.com/johansan/notebook-navigator/issues/397)
 
 Folders
 - [Add omnisearch/filter functionality to folder / tag navigation pane](https://github.com/johansan/notebook-navigator/issues/293)
