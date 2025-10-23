@@ -69,6 +69,7 @@ List pane
 - [Render image previews from image URLs in properties](https://github.com/johansan/notebook-navigator/issues/322)
 - [Allow Manual Sort in Subfolders / Favorites / Notes](https://github.com/johansan/notebook-navigator/issues/328)
 - [Auto-icons for certain notes](https://github.com/johansan/notebook-navigator/issues/331)
+- [Add 'Large thumbnail view" & "Medium thumbnail view"](https://github.com/johansan/notebook-navigator/issues/429)
 
 Notes
 - [Omit HTML tags in text previews](https://github.com/johansan/notebook-navigator/issues/251)
