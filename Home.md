@@ -28,6 +28,7 @@ Context (folders, tags, x)
 - [Bases as third category in left pane, like Apple Notes Smart Folders](https://github.com/johansan/notebook-navigator/issues/204)
 - [Property-based navigation](https://github.com/johansan/notebook-navigator/issues/126)
 - [An interactive pane showing connections within connections, with wikilinks or tags](https://github.com/johansan/notebook-navigator/issues/129)
+- [Bases views visible in the navigation pane under each base](https://github.com/johansan/notebook-navigator/issues/448)
 
 Startup
 - [Make NN always start in a specific folder or root folder](https://github.com/johansan/notebook-navigator/issues/186)
