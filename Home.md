@@ -47,6 +47,9 @@ Icons
 - [Add Icon pack Dashboard Icons](https://github.com/johansan/notebook-navigator/issues/396)
 - [Add Icon pack selfhst/icons](https://github.com/johansan/notebook-navigator/issues/397)
 
+Colors
+- [Add a field to enter RGBA values as R, G, B, A](https://github.com/johansan/notebook-navigator/issues/434)
+
 Folders
 - [Add omnisearch/filter functionality to folder / tag navigation pane](https://github.com/johansan/notebook-navigator/issues/293)
 - [Add visual separators between folder](https://github.com/johansan/notebook-navigator/issues/302)
