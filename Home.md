@@ -43,6 +43,9 @@ Navigation pane
 - [Add multi-select support for folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/291)
 - [Add color-based folder search/filtering system (like file tags, only for folders)](https://github.com/johansan/notebook-navigator/issues/292)
 
+Shortcuts
+- [Add small clickable icon links in the shortcuts section to easily navigate the vault](https://github.com/johansan/notebook-navigator/issues/450)
+
 Banner
 - [Add command to toggle banner image on or off](https://github.com/johansan/notebook-navigator/issues/432)
 - [Banner taking on a note/folder note property picture instead of being static](https://github.com/johansan/notebook-navigator/issues/427)
