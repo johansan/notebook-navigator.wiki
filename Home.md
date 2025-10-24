@@ -89,6 +89,8 @@ Tags
 - [Create note inside a tag with "New note" button just like inside a folder](https://github.com/johansan/notebook-navigator/issues/344)
 - [Allow tag selection to filter the current folder view](https://github.com/johansan/notebook-navigator/issues/364)
 - [Multi-tag selection in tag pane](https://github.com/johansan/notebook-navigator/issues/404)
+- [Tag wrangler plugin integration](https://github.com/johansan/notebook-navigator/issues/446)
+
 
 UX - Look and feel
 - [Support vertical splitting of file and folder panes](https://github.com/johansan/notebook-navigator/issues/227)
