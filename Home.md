@@ -43,6 +43,10 @@ Navigation pane
 - [Add multi-select support for folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/291)
 - [Add color-based folder search/filtering system (like file tags, only for folders)](https://github.com/johansan/notebook-navigator/issues/292)
 
+Banner
+- [Add command to toggle banner image on or off](https://github.com/johansan/notebook-navigator/issues/432)
+- [Banner taking on a note/folder note property picture instead of being static](https://github.com/johansan/notebook-navigator/issues/427)
+
 Icons
 - [Add Icon pack Dashboard Icons](https://github.com/johansan/notebook-navigator/issues/396)
 - [Add Icon pack selfhst/icons](https://github.com/johansan/notebook-navigator/issues/397)
