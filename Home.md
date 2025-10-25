@@ -81,6 +81,7 @@ List pane
 - [Allow Manual Sort in Subfolders / Favorites / Notes](https://github.com/johansan/notebook-navigator/issues/328)
 - [Auto-icons for certain notes](https://github.com/johansan/notebook-navigator/issues/331)
 - [Add 'Large thumbnail view" & "Medium thumbnail view"](https://github.com/johansan/notebook-navigator/issues/429)
+- [Remember last file for each folder](https://github.com/johansan/notebook-navigator/issues/451)
 
 Notes
 - [Omit HTML tags in text previews](https://github.com/johansan/notebook-navigator/issues/251)
