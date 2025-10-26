@@ -85,6 +85,7 @@ List pane
 - [Auto-icons for certain notes](https://github.com/johansan/notebook-navigator/issues/331)
 - [Add 'Large thumbnail view" & "Medium thumbnail view"](https://github.com/johansan/notebook-navigator/issues/429)
 - [Remember last file for each folder](https://github.com/johansan/notebook-navigator/issues/451)
+- [Add a File Filter Button to the List Pane Toolbar](https://github.com/johansan/notebook-navigator/issues/456)
 
 Quick links
 - [Allow vertical or other display options for quick links](https://github.com/johansan/notebook-navigator/issues/458)
