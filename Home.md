@@ -86,6 +86,9 @@ List pane
 - [Add 'Large thumbnail view" & "Medium thumbnail view"](https://github.com/johansan/notebook-navigator/issues/429)
 - [Remember last file for each folder](https://github.com/johansan/notebook-navigator/issues/451)
 
+Quick links
+- [Allow vertical or other display options for quick links](https://github.com/johansan/notebook-navigator/issues/458)
+
 Notes
 - [Omit HTML tags in text previews](https://github.com/johansan/notebook-navigator/issues/251)
 
