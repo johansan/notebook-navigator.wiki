@@ -1,134 +1,146 @@
-Welcome to the Notebook Navigator roadmap!
+# Notebook Navigator roadmap
 
-### Features that will not be added
+## Features that will not be added
 
-- I will not make NN look like the built-in explorer **mixing folders and files in the same pane**. If you have certain files that you must see in your navigation pane you can pin them to the Shortcuts section on top. 
-- I also will not implement features that hack into the Obsidian editor using **monkey-patching** or **DOM-hacks**.
-- **Excalidraw previews** - if you want Excalidraw-previews I recommend you contact the plugin author and ask him to save the document as PNG images in your Obsidian resources folder, and then saves that filename as property. Should be easy for him, and would make it very easy to add Excalidraw previews to NN. Before that adding support for Excalidraw previews is not technically possible in a way that fits into the NN architecture.
+### Core Architecture
+- **Mixed folders and files in same pane** - Will not implement built-in explorer style mixing. Use Shortcuts for pinning specific files
+- **Monkey-patching or DOM-hacks** - No features that hack into the Obsidian editor internals
+- **Excalidraw previews** - Not technically feasible without Excalidraw plugin saving PNGs. Contact Excalidraw author for support
 
-<br/>
+### Obsidian Editor Integration (Out of Scope)
+- [Show NN tag colors in Obsidian editor tags](https://github.com/johansan/notebook-navigator/issues/287)
+- [Sync editor tag colors with Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/280)
+- [Hook into Obsidian breadcrumbs for NN navigation](https://github.com/johansan/notebook-navigator/issues/277)
+- [Make Obsidian breadcrumbs open Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/306)
+- [Click tag in editor to reveal in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/177)
 
-### OBSIDIAN INTEGRATION - Will not implement
+## Navigation Pane
 
-- [Show NN tag colors in tags showing in Obsidian editor](https://github.com/johansan/notebook-navigator/issues/287)
-- [Keep tags shown in the editor the same color as tags in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/280)
-- [Hook into Obsidian breadcrumbs - Change so links open with Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/277)
-- [Click on Obsidian breadcrumbs to take you to Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/306)
+### Folders
+- **Organization**
+  - [Add divider/separator lines between folders](https://github.com/johansan/notebook-navigator/issues/302)
+  - [Visual separators for grouping folders](https://github.com/johansan/notebook-navigator/issues/361)
+  - [Multi-select support for folders](https://github.com/johansan/notebook-navigator/issues/291)
+  - [Color-based folder filtering system](https://github.com/johansan/notebook-navigator/issues/292)
+- **Sorting & Display**
+  - [Default sorting settings for top-level and sub-folders](https://github.com/johansan/notebook-navigator/issues/290)
+  - [Search/filter folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/293)
+  - [Show tag count next to Tags and Favorites sections](https://github.com/johansan/notebook-navigator/issues/217)
+- **Commands**
+  - [Add duplicate folder command](https://github.com/johansan/notebook-navigator/issues/441)
+  - [Add rename folder command](https://github.com/johansan/notebook-navigator/issues/441)
 
-<br/>
+### Folder Notes
+- **Display Options**
+  - [Show folder notes in subfolders when descendants is off](https://github.com/johansan/notebook-navigator/issues/288)
+  - [Support folder notes in parent folder location](https://github.com/johansan/notebook-navigator/issues/387)
 
-### USER FEATURE REQUESTS (IN NO SPECIAL ORDER)
+### Tags
+- **Tag Management**
+  - [Rename tag functionality](https://github.com/johansan/notebook-navigator/issues/245)
+  - [Delete tag functionality](https://github.com/johansan/notebook-navigator/issues/131)
+  - [Multi-tag selection in tag pane](https://github.com/johansan/notebook-navigator/issues/404)
+  - [Create note inside a tag (like folder creation)](https://github.com/johansan/notebook-navigator/issues/344)
+- **Tag Navigation**
+  - [Tag filtering tree in list pane](https://github.com/johansan/notebook-navigator/issues/313)
+  - [Allow tag selection to filter current folder view](https://github.com/johansan/notebook-navigator/issues/364)
+- **Plugin Integration**
+  - [Tag Wrangler plugin integration for tag notes and operations](https://github.com/johansan/notebook-navigator/issues/446)
+  - [Re-use code from Tags Overview plugin](https://github.com/johansan/notebook-navigator/issues/311)
 
-API Integrations with other plugins
-- [Expose API functions to allow integration with folder items sorting providers (e.g. Custom File Explorer sorting plugin)](https://github.com/johansan/notebook-navigator/issues/286)
-- [Add Excalidraw Featured Image Support](https://github.com/johansan/notebook-navigator/issues/384)
+### Shortcuts
+- **Shortcuts Section**
+  - [Add small clickable icon links in shortcuts section](https://github.com/johansan/notebook-navigator/issues/450)
 
+### Smart Folders / Bases (Third Context Type)
+- **Saved Searches & Dynamic Views**
+  - [Bases/Smart Folders like Apple Notes (saved searches)](https://github.com/johansan/notebook-navigator/issues/204)
+  - [Bases views visible under each base in navigation](https://github.com/johansan/notebook-navigator/issues/448)
+  - [Property-based navigation system](https://github.com/johansan/notebook-navigator/issues/126)
+  - [Interactive pane for connections/wikilinks/tags](https://github.com/johansan/notebook-navigator/issues/129)
 
-Context (folders, tags, x)
-- [Bases as third category in left pane, like Apple Notes Smart Folders](https://github.com/johansan/notebook-navigator/issues/204)
-- [Property-based navigation](https://github.com/johansan/notebook-navigator/issues/126)
-- [An interactive pane showing connections within connections, with wikilinks or tags](https://github.com/johansan/notebook-navigator/issues/129)
-- [Bases views visible in the navigation pane under each base](https://github.com/johansan/notebook-navigator/issues/448)
+### Visual & Behavior
+- **Icons**
+  - [Custom icons from SVG images](https://github.com/johansan/notebook-navigator/issues/284)
+  - [Import custom SVG icons](https://github.com/johansan/notebook-navigator/issues/261)
+  - [Add Dashboard Icons pack](https://github.com/johansan/notebook-navigator/issues/396)
+  - [Add selfhst/icons pack](https://github.com/johansan/notebook-navigator/issues/397)
+- **Other Features**
+  - [Show note preview on hover (like built-in explorer)](https://github.com/johansan/notebook-navigator/issues/191)
+  - [Open with external program menu option](https://github.com/johansan/notebook-navigator/issues/213)
+  - [Undo move and tag changes with Ctrl+Z](https://github.com/johansan/notebook-navigator/issues/223)
+  - [Optional section showing currently open notes](https://github.com/johansan/notebook-navigator/issues/381)
 
-Startup
-- [Make NN always start in a specific folder or root folder](https://github.com/johansan/notebook-navigator/issues/186)
+## List Pane
 
-Navigation pane
-- [Show note preview like the built-in file explorer](https://github.com/johansan/notebook-navigator/issues/191)
-- [Show tag count next to "Tags" and "Favorites"](https://github.com/johansan/notebook-navigator/issues/217)
-- ["Open with" external program menu option](https://github.com/johansan/notebook-navigator/issues/213)
-- [Undo move and tag changes with ctrl+z](https://github.com/johansan/notebook-navigator/issues/223)
-- [Custom Icons From SVG Images](https://github.com/johansan/notebook-navigator/issues/284)
-- [Add default sorting setting for top-level and sub-folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/290)
-- [Add multi-select support for folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/291)
-- [Add color-based folder search/filtering system (like file tags, only for folders)](https://github.com/johansan/notebook-navigator/issues/292)
+### File Display
+- **Quick Links (Hover Actions)**
+  - [Vertical or alternative display layouts for quick links](https://github.com/johansan/notebook-navigator/issues/458)
+- **Preview & Appearance**
+  - [Ignore first line in note text preview](https://github.com/johansan/notebook-navigator/issues/249)
+  - [Omit HTML tags in text previews](https://github.com/johansan/notebook-navigator/issues/251)
+  - [Customizable height for file preview cards](https://github.com/johansan/notebook-navigator/issues/262)
+  - [Large & Medium thumbnail view options](https://github.com/johansan/notebook-navigator/issues/429)
+  - [Render image previews from URL properties](https://github.com/johansan/notebook-navigator/issues/322)
+  - [Auto-icons for certain note types](https://github.com/johansan/notebook-navigator/issues/331)
+- **File Information**
+  - [Display file size in list pane](https://github.com/johansan/notebook-navigator/issues/235)
+  - [Global setting for SLIM appearance default](https://github.com/johansan/notebook-navigator/issues/289)
 
-Commands
-- [Add duplicate folder and rename folder commands](https://github.com/johansan/notebook-navigator/issues/441)
+### File Management
+- **Sorting**
+  - [Manual file sorting (drag and drop)](https://github.com/johansan/notebook-navigator/issues/197)
+  - [Manual sort in subfolders/favorites/notes](https://github.com/johansan/notebook-navigator/issues/328)
+- **Navigation**
+  - [Remember last selected file for each folder](https://github.com/johansan/notebook-navigator/issues/451)
+  - [Prevent already open file from opening in new tab](https://github.com/johansan/notebook-navigator/issues/143)
+  - [Keyboard navigation - open notes with ENTER](https://github.com/johansan/notebook-navigator/issues/233)
 
-Shortcuts
-- [Add small clickable icon links in the shortcuts section to easily navigate the vault](https://github.com/johansan/notebook-navigator/issues/450)
+### Search & Filtering
+- **Tag Filtering**
+  - [Filter by tags in current note command](https://github.com/johansan/notebook-navigator/issues/298)
+  - [Better tag filtering like Bear app](https://github.com/johansan/notebook-navigator/issues/341)
+  - [File filter button in list pane toolbar](https://github.com/johansan/notebook-navigator/issues/456)
+- **Search Integration**
+  - [Send note to Obsidian search plugin](https://github.com/johansan/notebook-navigator/issues/342)
 
-Banner
-- [Add command to toggle banner image on or off](https://github.com/johansan/notebook-navigator/issues/432)
-- [Banner taking on a note/folder note property picture instead of being static](https://github.com/johansan/notebook-navigator/issues/427)
+### Visual Features
+- **Interactive Elements**
+  - [Make wikilinks in preview text clickable](https://github.com/johansan/notebook-navigator/issues/130)
+  - [Show page preview on hover](https://github.com/johansan/notebook-navigator/issues/232)
 
-Icons
-- [Add Icon pack Dashboard Icons](https://github.com/johansan/notebook-navigator/issues/396)
-- [Add Icon pack selfhst/icons](https://github.com/johansan/notebook-navigator/issues/397)
+## Overall Interface
 
-Colors
-- [Add a field to enter RGBA values as R, G, B, A](https://github.com/johansan/notebook-navigator/issues/434)
+### Layout Options
+- **Pane Layout**
+  - [Flip dual panel layout (folder pane on right)](https://github.com/johansan/notebook-navigator/issues/85)
+  - [Auto-hide list pane when clicking main view](https://github.com/johansan/notebook-navigator/issues/246)
+- **Toolbar & Controls**
+  - [Show/hide/rearrange toolbar buttons](https://github.com/johansan/notebook-navigator/issues/408)
 
-Folders
-- [Add omnisearch/filter functionality to folder / tag navigation pane](https://github.com/johansan/notebook-navigator/issues/293)
-- [Add visual separators between folder](https://github.com/johansan/notebook-navigator/issues/302)
-- [Provide a way to have dividers in the navigation pane to visually separate groups of folders](https://github.com/johansan/notebook-navigator/issues/361)
+### Banner & Themes
+- **Banner**
+  - [Dynamic banner from note/folder property](https://github.com/johansan/notebook-navigator/issues/427)
+  - [Command to toggle banner on/off](https://github.com/johansan/notebook-navigator/issues/432)
+- **Colors & Themes**
+  - [RGBA value input fields (R, G, B, A)](https://github.com/johansan/notebook-navigator/issues/434)
+  - [Make text font size themable](https://github.com/johansan/notebook-navigator/issues/230)
 
+### Startup & Navigation
+- **Startup Options**
+  - [Always start in specific folder or root](https://github.com/johansan/notebook-navigator/issues/186)
 
-Folder notes
-- [Convert note into folder with foldernote](https://github.com/johansan/notebook-navigator/issues/237)
-- [Make folder notes templatable](https://github.com/johansan/notebook-navigator/issues/343)
-- [Make folder notes show in subfolders even when show descendants is off](https://github.com/johansan/notebook-navigator/issues/288)
-- [Support folder notes in parent folder](https://github.com/johansan/notebook-navigator/issues/387)
+## Commands & Keyboard
 
-List pane
-- [Manual file sorting](https://github.com/johansan/notebook-navigator/issues/197)
-- [Prevent an already open file from being opened in new tab](https://github.com/johansan/notebook-navigator/issues/143)
-- [Display file size in the list pane](https://github.com/johansan/notebook-navigator/issues/235)
-- [Keyboard navigation - open notes with ENTER](https://github.com/johansan/notebook-navigator/issues/233)
-- [Ignore first line of note text in text preview](https://github.com/johansan/notebook-navigator/issues/249)
-- [Customize height of file preview cards](https://github.com/johansan/notebook-navigator/issues/262)
-- [Add global setting to default all file views in SLIM appearance](https://github.com/johansan/notebook-navigator/issues/289)
-- [Render image previews from image URLs in properties](https://github.com/johansan/notebook-navigator/issues/322)
-- [Allow Manual Sort in Subfolders / Favorites / Notes](https://github.com/johansan/notebook-navigator/issues/328)
-- [Auto-icons for certain notes](https://github.com/johansan/notebook-navigator/issues/331)
-- [Add 'Large thumbnail view" & "Medium thumbnail view"](https://github.com/johansan/notebook-navigator/issues/429)
-- [Remember last file for each folder](https://github.com/johansan/notebook-navigator/issues/451)
-- [Add a File Filter Button to the List Pane Toolbar](https://github.com/johansan/notebook-navigator/issues/456)
+### Keyboard Navigation
+- [Vim keybindings for navigation/file manipulation](https://github.com/johansan/notebook-navigator/issues/250)
 
-Quick links
-- [Allow vertical or other display options for quick links](https://github.com/johansan/notebook-navigator/issues/458)
+## Plugin Integration
 
-Notes
-- [Omit HTML tags in text previews](https://github.com/johansan/notebook-navigator/issues/251)
+### API Development
+- [Expose API for folder sorting providers](https://github.com/johansan/notebook-navigator/issues/286)
+- [Add Excalidraw featured image support](https://github.com/johansan/notebook-navigator/issues/384)
 
-Search
-- [New command: Filter by tags in current note](https://github.com/johansan/notebook-navigator/issues/298)
-- [Better tag filtering in list pane (like in Bear app)](https://github.com/johansan/notebook-navigator/issues/341)
-- ["Search for file" to send a note to obsidian search plugin](https://github.com/johansan/notebook-navigator/issues/342)
-
-Tags
-- [Rename tag](https://github.com/johansan/notebook-navigator/issues/245)
-- [Delete tag / Rename tag](https://github.com/johansan/notebook-navigator/issues/131)
-- [Click on tag in editor window to reveal tag in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/177)
-- [List pane: Filtering the files/notes in list pane by tags resp. tag tree populated by the tags inside the notes of the list](https://github.com/johansan/notebook-navigator/issues/313)
-- [Re-use the code from Tags Overview plugin](https://github.com/johansan/notebook-navigator/issues/311)
-- [Create note inside a tag with "New note" button just like inside a folder](https://github.com/johansan/notebook-navigator/issues/344)
-- [Allow tag selection to filter the current folder view](https://github.com/johansan/notebook-navigator/issues/364)
-- [Multi-tag selection in tag pane](https://github.com/johansan/notebook-navigator/issues/404)
-- [Tag wrangler plugin integration](https://github.com/johansan/notebook-navigator/issues/446)
-
-
-UX - Look and feel
-- [Support vertical splitting of file and folder panes](https://github.com/johansan/notebook-navigator/issues/227)
-- [Option to Flip Dual Panel Layout (Folder Pane on the Right)](https://github.com/johansan/notebook-navigator/issues/85)
-- [Make wikilinks in preview text clickable](https://github.com/johansan/notebook-navigator/issues/130)
-- [Make text font size themable](https://github.com/johansan/notebook-navigator/issues/230)
-- [Show Page Preview on hover](https://github.com/johansan/notebook-navigator/issues/232)
-- [Auto hide list pane when clicking in main view](https://github.com/johansan/notebook-navigator/issues/246)
-- [Import custom SVG icons](https://github.com/johansan/notebook-navigator/issues/261)
-- [Make navpane and filelist have same background color on desktop in single pane mode](https://github.com/johansan/notebook-navigator/issues/312)
-- [Have a optional section with 'open notes'](https://github.com/johansan/notebook-navigator/issues/381)
-- [Show/hide/rearrange toolbar buttons](https://github.com/johansan/notebook-navigator/issues/408)
-
-Settings
-- [Tabbed or folded settings sections to ease navigation](https://github.com/johansan/notebook-navigator/issues/319)
-
-Keyboard
--[Vim keybindings for navigation/file manipulation](https://github.com/johansan/notebook-navigator/issues/250)
-
-Third party plugin integration
-- [Add hooks in navtree for third party plugins (Hold CMD key on any file in the navigator for preview or open a float editor by using Hover Editor plugin)](https://github.com/johansan/notebook-navigator/issues/173)
-- [Compatibility with supercharged links plugin](https://github.com/johansan/notebook-navigator/issues/91)
-
+### Third-Party Plugin Support
+- [Hover Editor plugin hooks (CMD preview/float editor)](https://github.com/johansan/notebook-navigator/issues/173)
+- [Supercharged Links plugin compatibility](https://github.com/johansan/notebook-navigator/issues/91)
