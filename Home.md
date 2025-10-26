@@ -1,5 +1,7 @@
 # Notebook Navigator roadmap
 
+Updated October 26, 2025
+
 ## Features that will not be added
 
 ### Core Architecture
