@@ -24,6 +24,7 @@ Updated October 26, 2025
   - [Visual separators for grouping folders](https://github.com/johansan/notebook-navigator/issues/361)
   - [Multi-select support for folders](https://github.com/johansan/notebook-navigator/issues/291)
   - [Color-based folder filtering system](https://github.com/johansan/notebook-navigator/issues/292)
+  - [Add "Auto Collapse Folder" mode for folder navigation](https://github.com/johansan/notebook-navigator/issues/465)
 - **Sorting & Display**
   - [Default sorting settings for top-level and sub-folders](https://github.com/johansan/notebook-navigator/issues/290)
   - [Search/filter folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/293)
