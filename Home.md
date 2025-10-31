@@ -153,3 +153,8 @@ Updated October 26, 2025
 ### Third-Party Plugin Support
 - [Hover Editor plugin hooks (CMD preview/float editor)](https://github.com/johansan/notebook-navigator/issues/173)
 - [Supercharged Links plugin compatibility](https://github.com/johansan/notebook-navigator/issues/91)
+
+## Settings
+
+### Finding things
+- [Search bar in plugin settings](https://github.com/johansan/notebook-navigator/issues/472)
