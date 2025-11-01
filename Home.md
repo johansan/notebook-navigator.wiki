@@ -121,6 +121,7 @@ Updated October 26, 2025
   - [File filter button in list pane toolbar](https://github.com/johansan/notebook-navigator/issues/456)
 - **Search Integration**
   - [Send note to Obsidian search plugin](https://github.com/johansan/notebook-navigator/issues/342)
+  - [Use Omnisearch Sorting for Omnisearch results](https://github.com/johansan/notebook-navigator/issues/488)
 
 ### Visual Features
 - **Interactive Elements**
