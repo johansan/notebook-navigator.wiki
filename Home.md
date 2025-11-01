@@ -1,7 +1,6 @@
 # Index
 
-
-Roadmap - this page
+**Roadmap** - this page
 
 [[CSS Snippets]] - List of CSS snippets to make Notebook Navigator work better with some themes.
 
