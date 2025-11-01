@@ -41,6 +41,8 @@ Updated October 26, 2025
   - [Default sorting settings for top-level and sub-folders](https://github.com/johansan/notebook-navigator/issues/290)
   - [Search/filter folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/293)
   - [Show tag count next to Tags and Favorites sections](https://github.com/johansan/notebook-navigator/issues/217)
+- **Navigation**
+  - [Back and forward button anywhere on the navigator panel](https://github.com/johansan/notebook-navigator/issues/481)
 - **Commands**
   - [Add duplicate folder command](https://github.com/johansan/notebook-navigator/issues/441)
   - [Add rename folder command](https://github.com/johansan/notebook-navigator/issues/441)
