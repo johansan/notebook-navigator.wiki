@@ -1,3 +1,10 @@
+# Index
+
+
+Roadmap - this page
+
+[[CSS Snippets]] - List of CSS snippets to make Notebook Navigator work better with some themes.
+
 # Notebook Navigator roadmap
 
 Updated October 26, 2025
