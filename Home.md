@@ -2,7 +2,7 @@
 
 **Roadmap** - this page
 
-[[CSS Snippets]] - List of CSS snippets to make Notebook Navigator work better with some themes.
+[[Custom CSS]] - Handy CSS snippets to make Notebook Navigator work better with some themes.
 
 # Notebook Navigator roadmap
 
