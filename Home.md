@@ -109,6 +109,7 @@ Updated October 26, 2025
 - **Sorting**
   - [Manual file sorting (drag and drop)](https://github.com/johansan/notebook-navigator/issues/197)
   - [Manual sort in subfolders/favorites/notes](https://github.com/johansan/notebook-navigator/issues/328)
+  - [Ability to sort folder groups by most recently edited child note](https://github.com/johansan/notebook-navigator/issues/492)
 - **Navigation**
   - [Remember last selected file for each folder](https://github.com/johansan/notebook-navigator/issues/451)
   - [Prevent already open file from opening in new tab](https://github.com/johansan/notebook-navigator/issues/143)
