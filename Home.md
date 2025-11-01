@@ -154,6 +154,7 @@ Updated October 26, 2025
 
 ### Keyboard Navigation
 - [Vim keybindings for navigation/file manipulation](https://github.com/johansan/notebook-navigator/issues/250)
+- [Add hotkey "Open all notes in new windows"](https://github.com/johansan/notebook-navigator/issues/491)
 
 ## Plugin Integration
 
