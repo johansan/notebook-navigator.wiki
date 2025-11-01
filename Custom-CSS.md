@@ -1,5 +1,29 @@
 # Theme tips
 
+## Configure background color separately for desktop and mobile
+
+Thanks to @greetclammy you can use the following CSS snippet to configure background differently for desktop and mobile.
+See https://github.com/johansan/notebook-navigator/issues/469
+
+```
+body {
+  --nn-theme-list-bg: var(--background-secondary);
+  --nn-theme-list-header-bg: var(--background-secondary);
+}
+
+body.is-mobile.theme-light {
+  --nn-theme-mobile-nav-bg: var(--background-primary);
+  --nn-theme-list-bg: var(--background-primary);
+  --nn-theme-list-header-bg: var(--background-primary);
+}
+
+body.is-mobile.theme-dark {
+  --nn-theme-mobile-nav-bg: var(--background-secondary);
+  --nn-theme-list-bg: var(--background-secondary);
+  --nn-theme-list-header-bg: var(--background-secondary);
+}
+```
+
 ## Retroma theme
 
 If you use the Obsidian [Retroma theme](https://github.com/emarpiee/Retroma) you might want to use the following snippet to add padding to Notebook Navigator panes so the padding effect of the skin gets enough space:
