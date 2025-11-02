@@ -116,6 +116,8 @@ Updated October 26, 2025
   - [Keyboard navigation - open notes with ENTER](https://github.com/johansan/notebook-navigator/issues/233)
 
 ### Search & Filtering
+- **Search Filter**
+  - [Make properties searchable in filter search mode](https://github.com/johansan/notebook-navigator/issues/493)
 - **Tag Filtering**
   - [Filter by tags in current note command](https://github.com/johansan/notebook-navigator/issues/298)
   - [Better tag filtering like Bear app](https://github.com/johansan/notebook-navigator/issues/341)
