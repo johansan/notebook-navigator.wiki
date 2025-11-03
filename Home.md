@@ -32,7 +32,7 @@ Updated October 26, 2025
 
 ### Folders
 - **Organization**
-  - [Add divider/separator lines between folders](https://github.com/johansan/notebook-navigator/issues/302)
+  - [Notebook Navigator Profiles to show / hide sets of folders](https://github.com/johansan/notebook-navigator/issues/495)
   - [Visual separators for grouping folders](https://github.com/johansan/notebook-navigator/issues/361)
   - [Multi-select support for folders](https://github.com/johansan/notebook-navigator/issues/291)
   - [Color-based folder filtering system](https://github.com/johansan/notebook-navigator/issues/292)
