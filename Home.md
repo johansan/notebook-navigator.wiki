@@ -33,6 +33,7 @@ Updated October 26, 2025
 ### Folders
 - **Organization**
   - [Notebook Navigator Profiles to show / hide sets of folders](https://github.com/johansan/notebook-navigator/issues/495)
+  - [Add visual separators between folders](https://github.com/johansan/notebook-navigator/issues/302#issuecomment-3479064145)
   - [Visual separators for grouping folders](https://github.com/johansan/notebook-navigator/issues/361)
   - [Multi-select support for folders](https://github.com/johansan/notebook-navigator/issues/291)
   - [Color-based folder filtering system](https://github.com/johansan/notebook-navigator/issues/292)
