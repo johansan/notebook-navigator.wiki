@@ -54,6 +54,7 @@ Updated October 26, 2025
 
 ### Tags
 - **Tag Management**
+  - [Support batch tag manipulation](https://github.com/johansan/notebook-navigator/issues/497)
   - [Rename tag functionality](https://github.com/johansan/notebook-navigator/issues/245)
   - [Delete tag functionality](https://github.com/johansan/notebook-navigator/issues/131)
   - [Multi-tag selection in tag pane](https://github.com/johansan/notebook-navigator/issues/404)
