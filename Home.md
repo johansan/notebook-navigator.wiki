@@ -117,6 +117,8 @@ Updated October 26, 2025
   - [Remember last selected file for each folder](https://github.com/johansan/notebook-navigator/issues/451)
   - [Prevent already open file from opening in new tab](https://github.com/johansan/notebook-navigator/issues/143)
   - [Keyboard navigation - open notes with ENTER](https://github.com/johansan/notebook-navigator/issues/233)
+- **Pinned Notes**
+  - [Add "sticky" option to pinned notes in list pane](https://github.com/johansan/notebook-navigator/issues/500)
 
 ### Search & Filtering
 - **Search Filter**
