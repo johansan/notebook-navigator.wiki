@@ -70,6 +70,7 @@ Updated October 26, 2025
 ### Shortcuts
 - **Shortcuts Section**
   - [Add small clickable icon links in shortcuts section](https://github.com/johansan/notebook-navigator/issues/450)
+  - [Rename Shortcuts](https://github.com/johansan/notebook-navigator/issues/504)
 
 ### Smart Folders / Bases (Third Context Type)
 - **Saved Searches & Dynamic Views**
