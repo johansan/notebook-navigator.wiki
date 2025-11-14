@@ -76,6 +76,7 @@ Updated October 26, 2025
   - [Bases views visible under each base in navigation](https://github.com/johansan/notebook-navigator/issues/448)
   - [Property-based navigation system](https://github.com/johansan/notebook-navigator/issues/126)
   - [Interactive pane for connections/wikilinks/tags](https://github.com/johansan/notebook-navigator/issues/129)
+  - [API support for additional sources beyond tags and files](https://github.com/johansan/notebook-navigator/issues/518) 
 
 ### Visual & Behavior
 - **Icons**
