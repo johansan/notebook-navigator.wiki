@@ -101,7 +101,7 @@ Updated October 26, 2025
   - [Large & Medium thumbnail view options](https://github.com/johansan/notebook-navigator/issues/429)
   - [Render image previews from URL properties](https://github.com/johansan/notebook-navigator/issues/322)
   - [Auto-icons for certain note types](https://github.com/johansan/notebook-navigator/issues/331)
-  - [Replace the PIN icon with any supported icon](https://github.com/johansan/notebook-navigator/issues/474)
+  - [Add "Preview rows 0" option and Slim display mode by default](https://github.com/johansan/notebook-navigator/issues/529) 
 - **File Information**
   - [Display file size in list pane](https://github.com/johansan/notebook-navigator/issues/235)
   - [Global setting for SLIM appearance default](https://github.com/johansan/notebook-navigator/issues/289)
