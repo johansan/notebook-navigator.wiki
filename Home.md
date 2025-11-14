@@ -129,6 +129,9 @@ Updated October 26, 2025
   - [Send note to Obsidian search plugin](https://github.com/johansan/notebook-navigator/issues/342)
   - [Use Omnisearch Sorting for Omnisearch results](https://github.com/johansan/notebook-navigator/issues/488)
 
+### Fonts
+  - [Support for using Nerd Fonts as a source for icons](https://github.com/johansan/notebook-navigator/issues/525) 
+
 ### Visual Features
 - **Interactive Elements**
   - [Make wikilinks in preview text clickable](https://github.com/johansan/notebook-navigator/issues/130)
