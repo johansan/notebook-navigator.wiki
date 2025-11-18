@@ -121,6 +121,8 @@ Updated October 26, 2025
   - [Add "sticky" option to pinned notes in list pane](https://github.com/johansan/notebook-navigator/issues/500)
 
 ### Search & Filtering
+- **Global search**
+  - [Ability to search for tags across vault without having to go to the root](https://github.com/johansan/notebook-navigator/issues/545)
 - **Search Filter**
   - [Make properties searchable in filter search mode](https://github.com/johansan/notebook-navigator/issues/493)
 - **Tag Filtering**
