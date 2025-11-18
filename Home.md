@@ -80,6 +80,7 @@ Updated October 26, 2025
 
 ### Visual & Behavior
 - **Icons**
+  - [Add synced favorite icons to the icon picker (save/remove favorite icon)](https://github.com/johansan/notebook-navigator/issues/544)
   - [Custom icons from SVG images](https://github.com/johansan/notebook-navigator/issues/284)
   - [Import custom SVG icons](https://github.com/johansan/notebook-navigator/issues/261)
   - [Add Dashboard Icons pack](https://github.com/johansan/notebook-navigator/issues/396)
