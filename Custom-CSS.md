@@ -1,8 +1,26 @@
 # Theme tips
 
+## Disable indenting for top level folders
+
+Thanks to @edwardhorsford here is a snippet if you do not want your top level folders to be indented. <br/>
+See https://github.com/johansan/notebook-navigator/issues/557
+
+```
+/* Remove indentation from first level of folders */
+.nn-navitem.nn-folder {
+  padding-inline-start: calc(max(0, var(--level, 0) - 1) * var(--nn-setting-nav-indent)) !important;
+}
+
+/* Hide chevron on root folder only and prevent single clicks collapsing item*/
+.nn-navitem.nn-folder[data-level="0"] .nn-navitem-chevron {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+```
+
 ## Configure background color separately for desktop and mobile
 
-Thanks to @greetclammy you can use the following CSS snippet to configure background differently for desktop and mobile.
+Thanks to @greetclammy you can use the following CSS snippet to configure background differently for desktop and mobile. <br/>
 See https://github.com/johansan/notebook-navigator/issues/469
 
 ```
