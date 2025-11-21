@@ -26,6 +26,7 @@ Updated October 26, 2025
 ### Obsidian Editor Integration (Out of Scope)
 - [Show NN tag colors in Obsidian editor tags](https://github.com/johansan/notebook-navigator/issues/287)
 - [Sync editor tag colors with Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/280)
+- [Tag nodes in Graph view inheriting color set by NoteBook Navigator](https://github.com/johansan/notebook-navigator/issues/562)
 - [Hook into Obsidian breadcrumbs for NN navigation](https://github.com/johansan/notebook-navigator/issues/277)
 - [Make Obsidian breadcrumbs open Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/306)
 - [Click tag in editor to reveal in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/177)
