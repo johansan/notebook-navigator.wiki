@@ -14,6 +14,7 @@ Updated October 26, 2025
 - **Mixed folders and files in same pane** - Will not implement built-in explorer style mixing. Use Shortcuts for pinning specific files
 - **Monkey-patching or DOM-hacks** - No features that hack into the Obsidian editor internals
 - **Excalidraw previews** - Not technically feasible without Excalidraw plugin saving PNGs. Contact Excalidraw author for support
+- **Separate zoom levels for navigation and list pane** - Not technically possible, I can only set one zoom level for the plugin
 
 ### Navigation Pane
 - **Show files in the .trash folder** - There are many reasons for not showing a "🗑️ Trash" folder in Notebook Navigator. Files in Obsidian trash folder are not TFile / TFolder references and has to be read like an external folder. This means we will receive no file update events from Obsidian and have to manage everything within this folder manually. If Obsidian in the future adds support for the .trash folder to the Vault so files in it are indexed and events are firing then it would be extremely simple to add a "🗑️ Trash" folder to view and undelete files.
