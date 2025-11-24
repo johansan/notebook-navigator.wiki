@@ -53,6 +53,7 @@ Updated October 26, 2025
 - **Display Options**
   - [Show folder notes in subfolders when descendants is off](https://github.com/johansan/notebook-navigator/issues/288)
   - [Support folder notes in parent folder location](https://github.com/johansan/notebook-navigator/issues/387)
+  - [Allow custom name field in folder note for display name](https://github.com/johansan/notebook-navigator/issues/579)
 
 ### Tags
 - **Tag Management**
