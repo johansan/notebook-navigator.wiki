@@ -132,6 +132,7 @@ Updated November 24, 2025
   - [Ability to search for tags across vault without having to go to the root](https://github.com/johansan/notebook-navigator/issues/545)
 - **Search Filter**
   - [Make properties searchable in filter search mode](https://github.com/johansan/notebook-navigator/issues/493)
+  - [Support \`path\` in Search](https://github.com/johansan/notebook-navigator/issues/565)
 - **Tag Filtering**
   - [Filter by tags in current note command](https://github.com/johansan/notebook-navigator/issues/298)
   - [Better tag filtering like Bear app](https://github.com/johansan/notebook-navigator/issues/341)
