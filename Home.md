@@ -179,7 +179,6 @@ Updated November 24, 2025
 ## Plugin Integration
 
 ### API Development
-- [Allow custom scripts to be ran on folder rename](https://github.com/johansan/notebook-navigator/issues/570)
 - [Expose functionality to expand all folders to level 1, 2, 3](https://github.com/johansan/notebook-navigator/issues/566)
 - [Expose API for folder sorting providers](https://github.com/johansan/notebook-navigator/issues/286)
 - [Add Excalidraw featured image support](https://github.com/johansan/notebook-navigator/issues/384)
@@ -187,6 +186,7 @@ Updated November 24, 2025
 ### Third-Party Plugin Support
 - [Hover Editor plugin hooks (CMD preview/float editor)](https://github.com/johansan/notebook-navigator/issues/173)
 - [Supercharged Links plugin compatibility](https://github.com/johansan/notebook-navigator/issues/91)
+- [Allow custom scripts to be ran on folder rename](https://github.com/johansan/notebook-navigator/issues/570)
 
 ## Settings
 
