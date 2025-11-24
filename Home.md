@@ -93,6 +93,8 @@ Updated November 24, 2025
   - [Import custom SVG icons](https://github.com/johansan/notebook-navigator/issues/261)
   - [Add Dashboard Icons pack](https://github.com/johansan/notebook-navigator/issues/396)
   - [Add selfhst/icons pack](https://github.com/johansan/notebook-navigator/issues/397)
+- **Modals**
+  - [Explicitness on link syntax rename](https://github.com/johansan/notebook-navigator/issues/598)
 - **Menus**
   - [Ability to tailor context menu](https://github.com/johansan/notebook-navigator/issues/591)
 - **Other Features**
