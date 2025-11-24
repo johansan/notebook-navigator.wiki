@@ -67,6 +67,7 @@ Updated November 24, 2025
   - [Allow tag selection to filter current folder view](https://github.com/johansan/notebook-navigator/issues/364)
 - **Tag Display**
   - [Enable tag "aliases" in the tag tree view](https://github.com/johansan/notebook-navigator/issues/582)
+  - [Only show tags present in current folder](https://github.com/johansan/notebook-navigator/issues/558)
 - **Plugin Integration**
   - [Tag Wrangler plugin integration for tag notes and operations](https://github.com/johansan/notebook-navigator/issues/446)
   - [Re-use code from Tags Overview plugin](https://github.com/johansan/notebook-navigator/issues/311)
