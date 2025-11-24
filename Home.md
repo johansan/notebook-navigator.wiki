@@ -6,7 +6,7 @@
 
 # Notebook Navigator roadmap
 
-Updated October 26, 2025
+Updated November 24, 2025
 
 ## Features that will not be added
 
