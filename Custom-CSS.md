@@ -1,5 +1,11 @@
 # Theme tips
 
+## Disable list pane indenting when showing file icons
+
+To show icons in list pane but not indent list entries that don't have list icons use this (thanks to Discord/rotane):
+
+`.nn-file-icon-slot:not(:has(.nn-file-icon)) { display: none; }`
+
 ## Disable indenting for top level folders
 
 Thanks to @edwardhorsford here is a snippet if you do not want your top level folders to be indented. <br/>
