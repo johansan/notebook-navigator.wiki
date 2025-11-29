@@ -6,14 +6,13 @@
 
 # Notebook Navigator roadmap
 
-Updated November 24, 2025
+Updated November 29, 2025
 
 ## Features that will not be added
 
 ### Core Architecture
 - **Mixed folders and files in same pane** - Will not implement built-in explorer style mixing. Use Shortcuts for pinning specific files
 - **Monkey-patching or DOM-hacks** - No features that hack into the Obsidian editor internals
-- **Excalidraw previews** - Not technically feasible without Excalidraw plugin saving PNGs. Contact Excalidraw author for support
 - **Separate zoom levels for navigation and list pane** - Not technically possible, I can only set one zoom level for the plugin
 
 ### Navigation Pane
@@ -22,6 +21,7 @@ Updated November 24, 2025
 
 ### List Pane
 - **Custom file sort order** - Please see this post for details: https://github.com/johansan/notebook-navigator/issues/464. The main reasons for not adding custom sort order is (1) it will bloat the settings file since would have to save every sorted folder to the synced data.json file, and (2) it would decrease performance since it would add an extra layer between Obsidian and Notebook Navigator views. 
+- **Excalidraw previews** - Not technically feasible without Excalidraw plugin saving PNGs. Contact Excalidraw author for support
 
 ### Obsidian Editor Integration (Out of Scope)
 - [Show NN tag colors in Obsidian editor tags](https://github.com/johansan/notebook-navigator/issues/287)
@@ -31,23 +31,62 @@ Updated November 24, 2025
 - [Make Obsidian breadcrumbs open Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/306)
 - [Click tag in editor to reveal in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/177)
 
+## Overall Interface
+
+### Startup & Navigation
+- **Startup Options**
+  - [Always start in specific folder or root](https://github.com/johansan/notebook-navigator/issues/186)
+
+### Layout Options
+- **Pane Layout**
+  - [Flip dual panel layout (folder pane on right)](https://github.com/johansan/notebook-navigator/issues/85)
+  - [Auto-hide list pane when clicking main view](https://github.com/johansan/notebook-navigator/issues/246)
+
+### Banner & Themes
+- **Banner**
+  - [Dynamic banner from note/folder property](https://github.com/johansan/notebook-navigator/issues/427)
+  - [Command to toggle banner on/off](https://github.com/johansan/notebook-navigator/issues/432)
+- **Colors & Themes**
+  - [RGBA value input fields (R, G, B, A) not only HEX](https://github.com/johansan/notebook-navigator/issues/434)
+  - [Make text font size themable](https://github.com/johansan/notebook-navigator/issues/230)
+
+### Visual & Behavior
+- **Icons**
+  - [Add synced favorite icons to the icon picker (save/remove favorite icon)](https://github.com/johansan/notebook-navigator/issues/544)
+  - [Custom icons from SVG images](https://github.com/johansan/notebook-navigator/issues/284)
+  - [Import custom SVG icons](https://github.com/johansan/notebook-navigator/issues/261)
+  - [Add Dashboard Icons pack](https://github.com/johansan/notebook-navigator/issues/396)
+  - [Add selfhst/icons pack](https://github.com/johansan/notebook-navigator/issues/397)
+  - [Support for using Nerd Fonts as a source for icons](https://github.com/johansan/notebook-navigator/issues/525) 
+- **Modals**
+  - [Explicitness on link syntax rename](https://github.com/johansan/notebook-navigator/issues/598)
+- **Menus**
+  - [Ability to tailor context menu](https://github.com/johansan/notebook-navigator/issues/591)
+- **Other Features**
+  - [Open with external program menu option](https://github.com/johansan/notebook-navigator/issues/213)
+  - [Undo move and tag changes with Ctrl+Z](https://github.com/johansan/notebook-navigator/issues/223)
+  - [Optional section showing currently open notes](https://github.com/johansan/notebook-navigator/issues/381)
+
+### Settings
+- **Finding things**
+  - [Search bar in plugin settings](https://github.com/johansan/notebook-navigator/issues/472)
+
 ## Navigation Pane
 
 ### Folders
 - **Organization**
-  - [Notebook Navigator Profiles to show / hide sets of folders](https://github.com/johansan/notebook-navigator/issues/495)
+  - [Reorder vault profiles](https://github.com/johansan/notebook-navigator/issues/495)
   - [Multi-select support for folders](https://github.com/johansan/notebook-navigator/issues/291)
   - [Color-based folder filtering system](https://github.com/johansan/notebook-navigator/issues/292)
   - [Add "Auto Collapse Folder" mode for folder navigation](https://github.com/johansan/notebook-navigator/issues/465)
 - **Sorting & Display**
   - [Default sorting settings for top-level and sub-folders](https://github.com/johansan/notebook-navigator/issues/290)
   - [Search/filter folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/293)
-  - [Show tag count next to Tags and Favorites sections](https://github.com/johansan/notebook-navigator/issues/217)
 - **Navigation**
   - [Back and forward button anywhere on the navigator panel](https://github.com/johansan/notebook-navigator/issues/481)
 - **Commands**
-  - [Add duplicate folder command](https://github.com/johansan/notebook-navigator/issues/441)
-  - [Add rename folder command](https://github.com/johansan/notebook-navigator/issues/441)
+  - [Add command: Duplicate folder](https://github.com/johansan/notebook-navigator/issues/441)
+  - [Add command: Rename folder](https://github.com/johansan/notebook-navigator/issues/441)
 
 ### Folder Notes
 - **Display Options**
@@ -58,26 +97,19 @@ Updated November 24, 2025
 ### Tags
 - **Tag Management**
   - [Support batch tag manipulation](https://github.com/johansan/notebook-navigator/issues/497)
-  - [Rename tag functionality](https://github.com/johansan/notebook-navigator/issues/245)
-  - [Delete tag functionality](https://github.com/johansan/notebook-navigator/issues/131)
-  - [Multi-tag selection in tag pane](https://github.com/johansan/notebook-navigator/issues/404)
   - [Create note inside a tag (like folder creation)](https://github.com/johansan/notebook-navigator/issues/344)
 - **Tag Navigation**
   - [Tag filtering tree in list pane](https://github.com/johansan/notebook-navigator/issues/313)
-  - [Allow tag selection to filter current folder view](https://github.com/johansan/notebook-navigator/issues/364)
 - **Tag Display**
   - [Enable tag "aliases" in the tag tree view](https://github.com/johansan/notebook-navigator/issues/582)
   - [Only show tags present in current folder](https://github.com/johansan/notebook-navigator/issues/558)
-- **Plugin Integration**
-  - [Tag Wrangler plugin integration for tag notes and operations](https://github.com/johansan/notebook-navigator/issues/446)
-  - [Re-use code from Tags Overview plugin](https://github.com/johansan/notebook-navigator/issues/311)
 
 ### Shortcuts
 - **Shortcuts Section**
   - [Add small clickable icon links in shortcuts section](https://github.com/johansan/notebook-navigator/issues/450)
   - [Rename Shortcuts](https://github.com/johansan/notebook-navigator/issues/504)
 
-### Smart Folders / Bases (Third Context Type)
+### Smart Folders / Property-based hierarchy / Bases (Third Context Type)
 - **Saved Searches & Dynamic Views**
   - [Bases/Smart Folders like Apple Notes (saved searches)](https://github.com/johansan/notebook-navigator/issues/204)
   - [Bases views visible under each base in navigation](https://github.com/johansan/notebook-navigator/issues/448)
@@ -85,23 +117,6 @@ Updated November 24, 2025
   - [Interactive pane for connections/wikilinks/tags](https://github.com/johansan/notebook-navigator/issues/129)
   - [API support for additional sources beyond tags and files](https://github.com/johansan/notebook-navigator/issues/518) 
   - [Property filtering with results displayed via native Obsidian Bases](https://github.com/johansan/notebook-navigator/issues/584)
-
-### Visual & Behavior
-- **Icons**
-  - [Add synced favorite icons to the icon picker (save/remove favorite icon)](https://github.com/johansan/notebook-navigator/issues/544)
-  - [Custom icons from SVG images](https://github.com/johansan/notebook-navigator/issues/284)
-  - [Import custom SVG icons](https://github.com/johansan/notebook-navigator/issues/261)
-  - [Add Dashboard Icons pack](https://github.com/johansan/notebook-navigator/issues/396)
-  - [Add selfhst/icons pack](https://github.com/johansan/notebook-navigator/issues/397)
-- **Modals**
-  - [Explicitness on link syntax rename](https://github.com/johansan/notebook-navigator/issues/598)
-- **Menus**
-  - [Ability to tailor context menu](https://github.com/johansan/notebook-navigator/issues/591)
-- **Other Features**
-  - [Show note preview on hover (like built-in explorer)](https://github.com/johansan/notebook-navigator/issues/191)
-  - [Open with external program menu option](https://github.com/johansan/notebook-navigator/issues/213)
-  - [Undo move and tag changes with Ctrl+Z](https://github.com/johansan/notebook-navigator/issues/223)
-  - [Optional section showing currently open notes](https://github.com/johansan/notebook-navigator/issues/381)
 
 ## List Pane
 
@@ -115,10 +130,11 @@ Updated November 24, 2025
   - [Large & Medium thumbnail view options](https://github.com/johansan/notebook-navigator/issues/429)
   - [Render image previews from URL properties](https://github.com/johansan/notebook-navigator/issues/322)
   - [Auto-icons for certain note types](https://github.com/johansan/notebook-navigator/issues/331)
-  - [Add "Preview rows 0" option and Slim display mode by default](https://github.com/johansan/notebook-navigator/issues/529) 
+  - [Make wikilinks in preview text clickable](https://github.com/johansan/notebook-navigator/issues/130)
+  - [Support Page Preview core plugin](https://github.com/johansan/notebook-navigator/issues/232)
+  - [Add preview on hover (with ctrl/command key)](https://github.com/johansan/notebook-navigator/issues/191)
 - **File Information**
   - [Display file size in list pane](https://github.com/johansan/notebook-navigator/issues/235)
-  - [Global setting for SLIM appearance default](https://github.com/johansan/notebook-navigator/issues/289)
 
 ### File Management
 - **Sorting**
@@ -139,41 +155,12 @@ Updated November 24, 2025
   - [Make properties searchable in filter search mode](https://github.com/johansan/notebook-navigator/issues/493)
   - [Support \`path\` in Search](https://github.com/johansan/notebook-navigator/issues/565)
 - **Tag Filtering**
-  - [Filter by tags in current note command](https://github.com/johansan/notebook-navigator/issues/298)
+  - [Filter by "tags in current note" command](https://github.com/johansan/notebook-navigator/issues/298)
   - [Better tag filtering like Bear app](https://github.com/johansan/notebook-navigator/issues/341)
   - [File filter button in list pane toolbar](https://github.com/johansan/notebook-navigator/issues/456)
 - **Search Integration**
   - [Send note to Obsidian search plugin](https://github.com/johansan/notebook-navigator/issues/342)
   - [Use Omnisearch Sorting for Omnisearch results](https://github.com/johansan/notebook-navigator/issues/488)
-
-### Fonts
-  - [Support for using Nerd Fonts as a source for icons](https://github.com/johansan/notebook-navigator/issues/525) 
-
-### Visual Features
-- **Interactive Elements**
-  - [Make wikilinks in preview text clickable](https://github.com/johansan/notebook-navigator/issues/130)
-  - [Show page preview on hover](https://github.com/johansan/notebook-navigator/issues/232)
-
-## Overall Interface
-
-### Layout Options
-- **Pane Layout**
-  - [Flip dual panel layout (folder pane on right)](https://github.com/johansan/notebook-navigator/issues/85)
-  - [Auto-hide list pane when clicking main view](https://github.com/johansan/notebook-navigator/issues/246)
-- **Toolbar & Controls**
-  - [Show/hide/rearrange toolbar buttons](https://github.com/johansan/notebook-navigator/issues/408)
-
-### Banner & Themes
-- **Banner**
-  - [Dynamic banner from note/folder property](https://github.com/johansan/notebook-navigator/issues/427)
-  - [Command to toggle banner on/off](https://github.com/johansan/notebook-navigator/issues/432)
-- **Colors & Themes**
-  - [RGBA value input fields (R, G, B, A)](https://github.com/johansan/notebook-navigator/issues/434)
-  - [Make text font size themable](https://github.com/johansan/notebook-navigator/issues/230)
-
-### Startup & Navigation
-- **Startup Options**
-  - [Always start in specific folder or root](https://github.com/johansan/notebook-navigator/issues/186)
 
 ## Commands & Keyboard
 
@@ -193,7 +180,3 @@ Updated November 24, 2025
 - [Supercharged Links plugin compatibility](https://github.com/johansan/notebook-navigator/issues/91)
 - [Allow custom scripts to be ran on folder rename](https://github.com/johansan/notebook-navigator/issues/570)
 
-## Settings
-
-### Finding things
-- [Search bar in plugin settings](https://github.com/johansan/notebook-navigator/issues/472)
