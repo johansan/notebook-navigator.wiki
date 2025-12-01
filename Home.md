@@ -71,6 +71,26 @@ Updated November 29, 2025
 - **Finding things**
   - [Search bar in plugin settings](https://github.com/johansan/notebook-navigator/issues/472)
 
+## Commands & Keyboard
+
+### Keyboard Navigation
+- [Vim keybindings for navigation/file manipulation](https://github.com/johansan/notebook-navigator/issues/250)
+- [Add hotkey "Open all notes in new windows"](https://github.com/johansan/notebook-navigator/issues/491)
+
+## Plugin Integration
+
+### API Development
+- [Expose functionality to expand all folders to level 1, 2, 3](https://github.com/johansan/notebook-navigator/issues/566)
+- [Expose API for folder sorting providers](https://github.com/johansan/notebook-navigator/issues/286)
+- [Add Excalidraw featured image support](https://github.com/johansan/notebook-navigator/issues/384)
+
+### Third-Party Plugin Support
+- [Hover Editor plugin hooks (CMD preview/float editor)](https://github.com/johansan/notebook-navigator/issues/173)
+- [Supercharged Links plugin compatibility](https://github.com/johansan/notebook-navigator/issues/91)
+- [Allow custom scripts to be ran on folder rename](https://github.com/johansan/notebook-navigator/issues/570)
+- [Support 'Advanced Canvas' Tags](https://github.com/johansan/notebook-navigator/issues/616)
+
+
 ## Navigation Pane
 
 ### Folders
@@ -93,6 +113,8 @@ Updated November 29, 2025
   - [Show folder notes in subfolders when descendants is off](https://github.com/johansan/notebook-navigator/issues/288)
   - [Support folder notes in parent folder location](https://github.com/johansan/notebook-navigator/issues/387)
   - [Allow custom name field in folder note for display name](https://github.com/johansan/notebook-navigator/issues/579)
+- **Organization**
+  - [Allow folder notes with the same name as the folder in the parent folder](https://github.com/johansan/notebook-navigator/issues/624)
 
 ### Tags
 - **Tag Management**
@@ -100,6 +122,7 @@ Updated November 29, 2025
   - [Create note inside a tag (like folder creation)](https://github.com/johansan/notebook-navigator/issues/344)
 - **Tag Navigation**
   - [Tag filtering tree in list pane](https://github.com/johansan/notebook-navigator/issues/313)
+  - [Search field for tags in the sidebar](https://github.com/johansan/notebook-navigator/issues/622)
 - **Tag Display**
   - [Enable tag "aliases" in the tag tree view](https://github.com/johansan/notebook-navigator/issues/582)
   - [Only show tags present in current folder](https://github.com/johansan/notebook-navigator/issues/558)
@@ -154,6 +177,7 @@ Updated November 29, 2025
 - **Search Filter**
   - [Make properties searchable in filter search mode](https://github.com/johansan/notebook-navigator/issues/493)
   - [Support \`path\` in Search](https://github.com/johansan/notebook-navigator/issues/565)
+  - [Search the full content, just not the title](https://github.com/johansan/notebook-navigator/issues/623)
 - **Tag Filtering**
   - [Filter by "tags in current note" command](https://github.com/johansan/notebook-navigator/issues/298)
   - [Better tag filtering like Bear app](https://github.com/johansan/notebook-navigator/issues/341)
@@ -161,22 +185,3 @@ Updated November 29, 2025
 - **Search Integration**
   - [Send note to Obsidian search plugin](https://github.com/johansan/notebook-navigator/issues/342)
   - [Use Omnisearch Sorting for Omnisearch results](https://github.com/johansan/notebook-navigator/issues/488)
-
-## Commands & Keyboard
-
-### Keyboard Navigation
-- [Vim keybindings for navigation/file manipulation](https://github.com/johansan/notebook-navigator/issues/250)
-- [Add hotkey "Open all notes in new windows"](https://github.com/johansan/notebook-navigator/issues/491)
-
-## Plugin Integration
-
-### API Development
-- [Expose functionality to expand all folders to level 1, 2, 3](https://github.com/johansan/notebook-navigator/issues/566)
-- [Expose API for folder sorting providers](https://github.com/johansan/notebook-navigator/issues/286)
-- [Add Excalidraw featured image support](https://github.com/johansan/notebook-navigator/issues/384)
-
-### Third-Party Plugin Support
-- [Hover Editor plugin hooks (CMD preview/float editor)](https://github.com/johansan/notebook-navigator/issues/173)
-- [Supercharged Links plugin compatibility](https://github.com/johansan/notebook-navigator/issues/91)
-- [Allow custom scripts to be ran on folder rename](https://github.com/johansan/notebook-navigator/issues/570)
-
