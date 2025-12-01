@@ -1,3 +1,4 @@
+
 # Index
 
 **Roadmap** - this page
@@ -126,6 +127,8 @@ Updated December 1, 2025
 - **Tag Display**
   - [Enable tag "aliases" in the tag tree view](https://github.com/johansan/notebook-navigator/issues/582)
   - [Only show tags present in current folder](https://github.com/johansan/notebook-navigator/issues/558)
+- **Tag Notes**
+  - [Implement "tag notes" like Tag Wrangler](https://github.com/johansan/notebook-navigator/issues/446)
 
 ### Shortcuts
 - **Shortcuts Section**
