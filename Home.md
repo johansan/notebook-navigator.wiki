@@ -9,6 +9,11 @@
 
 Updated December 1, 2025
 
+## SDK Features I would like to see in Obsidian (added mostly for myself)
+- **Font scaling information**. Right now I have to add HTML probes during startup on Android to measure font scaling before the REACT view appears. Capacitor has a text zoom function and exposing it to plugins would be great. https://capacitorjs.com/docs/apis/text-zoom
+- **Options to set default file explorer**. Basically being able to register a plugin as file explorer, and then pick the default one to use. Would affect clicking on breadcrumbs etc within Obsidian. Much better solution than me trying to monkey patch the entire Obsidian UI. Posted as official feature request at: https://forum.obsidian.md/t/set-default-file-explorer-internal-or-plugin-like-notebook-navigator/108593
+
+
 ## Features that will not be added
 
 ### Core Architecture
