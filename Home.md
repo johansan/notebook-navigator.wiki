@@ -7,7 +7,7 @@
 
 # Notebook Navigator roadmap
 
-Updated December 1, 2025
+Updated December 5, 2025
 
 ## SDK Features I would like to see in Obsidian
 - **Font scaling information**. Right now I have to add HTML probes during startup on Android to measure font scaling before the REACT view appears. Capacitor has a text zoom function and exposing it to plugins would be great. https://capacitorjs.com/docs/apis/text-zoom
@@ -35,6 +35,7 @@ Updated December 1, 2025
 - [Hook into Obsidian breadcrumbs for NN navigation](https://github.com/johansan/notebook-navigator/issues/277)
 - [Make Obsidian breadcrumbs open Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/306)
 - [Click tag in editor to reveal in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/177)
+- [Automatically collapse (or open or leave as previous) YAML Properties when opening a Note](https://github.com/johansan/notebook-navigator/issues/603)
 
 ## Overall Interface
 
