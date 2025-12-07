@@ -13,7 +13,7 @@ Updated December 5, 2025
 - **Font scaling information**. Right now I have to add HTML probes during startup on Android to measure font scaling before the REACT view appears. Capacitor has a text zoom function and exposing it to plugins would be great. https://capacitorjs.com/docs/apis/text-zoom
 - **Options to set default file explorer**. Basically being able to register a plugin as file explorer, and then pick the default one to use. Would affect clicking on breadcrumbs etc within Obsidian. Much better solution than me trying to monkey patch the entire Obsidian UI. Posted as official feature request at: https://forum.obsidian.md/t/set-default-file-explorer-internal-or-plugin-like-notebook-navigator/108593
 
-## Features that will not be added
+## Features that will not be added in the near future
 
 ### Core Architecture
 - **Mixed folders and files in same pane** - Will not implement built-in explorer style mixing. Use Shortcuts for pinning specific files
@@ -26,7 +26,8 @@ Updated December 5, 2025
 
 ### List Pane
 - **Custom file sort order** - Please see this post for details: https://github.com/johansan/notebook-navigator/issues/464. The main reasons for not adding custom sort order is (1) it will bloat the settings file since would have to save every sorted folder to the synced data.json file, and (2) it would decrease performance since it would add an extra layer between Obsidian and Notebook Navigator views. 
-- **Excalidraw previews** - Not technically feasible without Excalidraw plugin saving PNGs. Contact Excalidraw author for support
+- **Virtual folders**. Same as Custom file order - the entire folder contents have to be saved to the synced settings file - it doesn't scale well and limits would have to be put in place like max files per folder and max number of folders. See this FR for more details: [Virtual folders](https://github.com/johansan/notebook-navigator/issues/636)
+- **Excalidraw previews** - Not technically feasible without Excalidraw plugin saving PNGs. Contact Excalidraw author for support.
 
 ### Obsidian Editor Integration (Out of Scope)
 - [Show NN tag colors in Obsidian editor tags](https://github.com/johansan/notebook-navigator/issues/287)
