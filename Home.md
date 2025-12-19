@@ -37,6 +37,7 @@ Updated December 5, 2025
 - [Make Obsidian breadcrumbs open Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/306)
 - [Click tag in editor to reveal in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/177)
 - [Automatically collapse (or open or leave as previous) YAML Properties when opening a Note](https://github.com/johansan/notebook-navigator/issues/603)
+- [Allow cancelling default openFile behavior for custom view compatibility](https://github.com/johansan/notebook-navigator/issues/643)
 
 ## Overall Interface
 
@@ -83,6 +84,7 @@ Updated December 5, 2025
 ### Keyboard Navigation
 - [Vim keybindings for navigation/file manipulation](https://github.com/johansan/notebook-navigator/issues/250)
 - [Add hotkey "Open all notes in new windows"](https://github.com/johansan/notebook-navigator/issues/491)
+- [Setting "short codes" as filters for Navigate to Folder menu](https://github.com/johansan/notebook-navigator/issues/647)
 
 ## Plugin Integration
 
@@ -155,18 +157,21 @@ Updated December 5, 2025
 ### File Display
 - **Quick Links (Hover Actions)**
   - [Vertical or alternative display layouts for quick links](https://github.com/johansan/notebook-navigator/issues/458)
+  - [New Quick Action buttons: Open in New Window, Right Pane, Left Pane](https://github.com/johansan/notebook-navigator/issues/641)
 - **Preview & Appearance**
   - [Ignore first line in note text preview](https://github.com/johansan/notebook-navigator/issues/249)
-  - [Omit HTML tags in text previews](https://github.com/johansan/notebook-navigator/issues/251)
   - [Customizable height for file preview cards](https://github.com/johansan/notebook-navigator/issues/262)
   - [Large & Medium thumbnail view options](https://github.com/johansan/notebook-navigator/issues/429)
   - [Render image previews from URL properties](https://github.com/johansan/notebook-navigator/issues/322)
   - [Auto-icons for certain note types](https://github.com/johansan/notebook-navigator/issues/331)
+  - [Set icons  for each file type](https://github.com/johansan/notebook-navigator/issues/638)
   - [Make wikilinks in preview text clickable](https://github.com/johansan/notebook-navigator/issues/130)
   - [Support Page Preview core plugin](https://github.com/johansan/notebook-navigator/issues/232)
   - [Add preview on hover (with ctrl/command key)](https://github.com/johansan/notebook-navigator/issues/191)
 - **File Information**
   - [Display file size in list pane](https://github.com/johansan/notebook-navigator/issues/235)
+- **Custom properties**
+  - [Allow custom property (frontmatter) to be listed below List previews](https://github.com/johansan/notebook-navigator/issues/644)
 
 ### File Management
 - **Editing**
