@@ -7,7 +7,7 @@
 
 # Notebook Navigator roadmap
 
-Updated December 5, 2025
+Updated December 19, 2025
 
 ## SDK Features I would like to see in Obsidian
 - **Font scaling information**. Right now I have to add HTML probes during startup on Android to measure font scaling before the REACT view appears. Capacitor has a text zoom function and exposing it to plugins would be great. https://capacitorjs.com/docs/apis/text-zoom
