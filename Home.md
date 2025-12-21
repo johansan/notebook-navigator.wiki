@@ -7,7 +7,7 @@
 
 # Notebook Navigator roadmap
 
-Updated December 19, 2025
+Updated December 21, 2025
 
 ## SDK Features I would like to see in Obsidian
 - **Font scaling information**. Right now I have to add HTML probes during startup on Android to measure font scaling before the REACT view appears. Capacitor has a text zoom function and exposing it to plugins would be great. https://capacitorjs.com/docs/apis/text-zoom
@@ -163,11 +163,13 @@ Updated December 19, 2025
   - [Customizable height for file preview cards](https://github.com/johansan/notebook-navigator/issues/262)
   - [Large & Medium thumbnail view options](https://github.com/johansan/notebook-navigator/issues/429)
   - [Render image previews from URL properties](https://github.com/johansan/notebook-navigator/issues/322)
-  - [Auto-icons for certain note types](https://github.com/johansan/notebook-navigator/issues/331)
-  - [Set icons  for each file type](https://github.com/johansan/notebook-navigator/issues/638)
   - [Make wikilinks in preview text clickable](https://github.com/johansan/notebook-navigator/issues/130)
   - [Support Page Preview core plugin](https://github.com/johansan/notebook-navigator/issues/232)
   - [Add preview on hover (with ctrl/command key)](https://github.com/johansan/notebook-navigator/issues/191)
+- **Icons**
+  - [Auto-icons for certain note types](https://github.com/johansan/notebook-navigator/issues/331)
+  - [Ability to Set Default Note Icon for each file type](https://github.com/johansan/notebook-navigator/issues/655)
+  - [Set icons  for each file type](https://github.com/johansan/notebook-navigator/issues/638)
 - **File Information**
   - [Display file size in list pane](https://github.com/johansan/notebook-navigator/issues/235)
 - **Custom properties**
