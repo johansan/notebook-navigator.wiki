@@ -1,7 +1,9 @@
 
-# Custom CSS
+# Index
 
-Check [[Custom CSS]] for a list of handy CSS snippets to make Notebook Navigator work better with some themes.
+- **Forks and contributions** - this page
+- **Notebook Navigator backlog** - this page
+- [[Custom CSS]] - Handy CSS snippets to make Notebook Navigator work better with some themes.
 
 # Forks and contributions (please read this first)
 
@@ -10,8 +12,6 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - I do not provide support for forks (bugs, feature requests, merge coordination, or troubleshooting).
 - Forks of an actively maintained plugin are generally not accepted in the Obsidian Community Directory. In practice, directory forks are only considered in limited cases (abandoned original, full rewrite, or original author approval), per Obsidian staff guidance.
 - There is a high chance that features implemented in a fork will be implemented upstream soon, making the fork effort redundant.
-
-**I currently do not accept pull requests or code contributions to this repository**. This is a complex codebase and reviewing external code typically takes more time than it takes for me to implement the change myself.
 
 # Notebook Navigator backlog
 
