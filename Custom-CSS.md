@@ -2,7 +2,8 @@
 
 ## Disable navpane and listpane scolling lists to go behind headers
 
-(thanks to Discord/rotane)
+If you do not want the scrollpanes to go behind the headers you can use this snippet. Just note it will break pinning shortcuts.
+(Discord/rotane)
 
 ```
 .nn-navigation-pane-scroller,
