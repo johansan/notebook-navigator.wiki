@@ -1,5 +1,22 @@
 # Theme tips
 
+## Disable navpane and listpane scolling lists to go behind headers
+
+(thanks to Discord/rotane)
+
+```
+.nn-navigation-pane-scroller,
+.nn-list-pane-scroller {
+    margin-top: 32px;
+}
+
+.nn-navigation-pane-scroller .nn-navigation-pane-overlay,
+.nn-list-pane-scroller .nn-list-pane-overlay {
+    position: fixed;
+    width: 100%;
+}
+```
+
 ## Disable list pane indenting when showing file icons
 
 To show icons in list pane but not indent list entries that don't have list icons use this (thanks to Discord/rotane):
