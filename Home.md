@@ -15,7 +15,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 
 # Notebook Navigator backlog
 
-Updated December 21, 2025
+Updated January 5, 2026
 
 ## SDK Features I would like to see in Obsidian
 - **Font scaling information**. Right now I have to add HTML probes during startup on Android to measure font scaling before the REACT view appears. Capacitor has a text zoom function and exposing it to plugins would be great. https://capacitorjs.com/docs/apis/text-zoom
@@ -146,10 +146,12 @@ Updated December 21, 2025
 - **Tag Notes**
   - [Implement "tag notes" like Tag Wrangler](https://github.com/johansan/notebook-navigator/issues/446)
 
-### Shortcuts
-- **Shortcuts Section**
+### Shortcuts & Recent Files
+- **Shortcuts**
   - [Add small clickable icon links in shortcuts section](https://github.com/johansan/notebook-navigator/issues/450)
   - [Rename Shortcuts](https://github.com/johansan/notebook-navigator/issues/504)
+- **Recent Files**
+  - [Sync recent files between mobile and desktop](https://github.com/johansan/notebook-navigator/issues/697)
 
 ### Smart Folders / Property-based hierarchy / Bases (Third Context Type)
 - **Saved Searches & Dynamic Views**
