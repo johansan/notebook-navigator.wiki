@@ -15,7 +15,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 
 # Notebook Navigator backlog
 
-Updated January 5, 2026
+Updated January 14, 2026
 
 ## SDK Features I would like to see in Obsidian
 - **Font scaling information**. Right now I have to add HTML probes during startup on Android to measure font scaling before the REACT view appears. Capacitor has a text zoom function and exposing it to plugins would be great. https://capacitorjs.com/docs/apis/text-zoom
@@ -31,6 +31,7 @@ Updated January 5, 2026
 ### Navigation Pane
 - **Show files in the .trash folder** - There are many reasons for not showing a "🗑️ Trash" folder in Notebook Navigator. Files in Obsidian trash folder are not TFile / TFolder references and has to be read like an external folder. This means we will receive no file update events from Obsidian and have to manage everything within this folder manually. If Obsidian in the future adds support for the .trash folder to the Vault so files in it are indexed and events are firing then it would be extremely simple to add a "🗑️ Trash" folder to view and undelete files.
 - **Drag folders to Obsidian canvas documents** - See https://github.com/johansan/notebook-navigator/issues/555. The problem is the way this works within Obsidian. Obsidian builds the entire payload in the drag-target. A better solution would have been to just drag the folder name and then allow Canvas to traverse and ge the notes. But this is not how it's done. Implementing this means Notebook Navigator would have to traverse the entire folder tree when users start dragging, filtering for hidden folders and notes, and builds a stringified list of notes. It scales very poorly.
+- **Create notes when tags are selected, allowing for 100% tag based workflow**. See [\[FR\] Create new notes while focus is on a tag · Issue #705 · johansan/notebook-navigator · GitHub](https://github.com/johansan/notebook-navigator/issues/705) . This is not technically possible without breaking other plugins like Templater.
 
 ### List Pane
 - **Custom file sort order** - Please see this post for details: https://github.com/johansan/notebook-navigator/issues/464. The main reasons for not adding custom sort order is (1) it will bloat the settings file since would have to save every sorted folder to the synced data.json file, and (2) it would decrease performance since it would add an extra layer between Obsidian and Notebook Navigator views. 
@@ -65,6 +66,7 @@ Updated January 5, 2026
 - **Colors & Themes**
   - [RGBA value input fields (R, G, B, A) not only HEX](https://github.com/johansan/notebook-navigator/issues/434)
   - [Make text font size themable](https://github.com/johansan/notebook-navigator/issues/230)
+  - [Add Obsidian theme colors to color picker](https://github.com/johansan/notebook-navigator/issues/685)
 
 ### Visual & Behavior
 - **Icons**
@@ -84,7 +86,9 @@ Updated January 5, 2026
   - [Optional section showing currently open notes](https://github.com/johansan/notebook-navigator/issues/381)
 
 ### Settings
-- **Finding things**
+**Filters**
+  - [Use ! as a prefix in filters to re-include hidden files/tags/folders](https://github.com/johansan/notebook-navigator/issues/724)
+**Finding things**
   - [Search bar in plugin settings](https://github.com/johansan/notebook-navigator/issues/472)
 
 ## Commands & Keyboard
@@ -137,6 +141,7 @@ Updated January 5, 2026
 - **Tag Management**
   - [Support batch tag manipulation](https://github.com/johansan/notebook-navigator/issues/497)
   - [Create note inside a tag (like folder creation)](https://github.com/johansan/notebook-navigator/issues/344)
+  - [Group all individual tags that have no child tags together, just like grouping without any tags?](https://github.com/johansan/notebook-navigator/issues/718)
 - **Tag Navigation**
   - [Tag filtering tree in list pane](https://github.com/johansan/notebook-navigator/issues/313)
   - [Search field for tags in the sidebar](https://github.com/johansan/notebook-navigator/issues/622)
@@ -149,10 +154,12 @@ Updated January 5, 2026
 ### Shortcuts & Recent Files
 - **Shortcuts**
   - [Add small clickable icon links in shortcuts section](https://github.com/johansan/notebook-navigator/issues/450)
-  - [Rename Shortcuts](https://github.com/johansan/notebook-navigator/issues/504)
+  - [Add groups to shortcuts](https://github.com/johansan/notebook-navigator/issues/726)
 - **Recent Files**
   - [Sync recent files between mobile and desktop](https://github.com/johansan/notebook-navigator/issues/697)
 
+Calendar
+- [Weekly/Monthly/Yearly notes](https://github.com/johansan/notebook-navigator/issues/714)
 ### Smart Folders / Property-based hierarchy / Bases (Third Context Type)
 - **Saved Searches & Dynamic Views**
   - [Bases/Smart Folders like Apple Notes (saved searches)](https://github.com/johansan/notebook-navigator/issues/204)
@@ -176,14 +183,16 @@ Updated January 5, 2026
   - [Make wikilinks in preview text clickable](https://github.com/johansan/notebook-navigator/issues/130)
   - [Support Page Preview core plugin](https://github.com/johansan/notebook-navigator/issues/232)
   - [Add preview on hover (with ctrl/command key)](https://github.com/johansan/notebook-navigator/issues/191)
+  - [Display local graph on local link hover over](https://github.com/johansan/notebook-navigator/issues/715)
 - **Icons**
   - [Auto-icons for certain note types](https://github.com/johansan/notebook-navigator/issues/331)
   - [Ability to Set Default Note Icon for each file type](https://github.com/johansan/notebook-navigator/issues/655)
   - [Set icons  for each file type](https://github.com/johansan/notebook-navigator/issues/638)
 - **File Information**
   - [Display file size in list pane](https://github.com/johansan/notebook-navigator/issues/235)
-- **Custom properties**
-  - [Allow custom property (frontmatter) to be listed below List previews](https://github.com/johansan/notebook-navigator/issues/644)
+- **Menus**
+  - [On Mac, instead of "Open in Finder" -> "Open in PathFinder"](https://github.com/johansan/notebook-navigator/issues/686)
+  - [Add a right-menu item to create folder note](https://github.com/johansan/notebook-navigator/issues/673)
 
 ### File Management
 - **Editing**
@@ -206,6 +215,7 @@ Updated January 5, 2026
   - [Make properties searchable in filter search mode](https://github.com/johansan/notebook-navigator/issues/493)
   - [Support \`path\` in Search](https://github.com/johansan/notebook-navigator/issues/565)
   - [Search the full content, just not the title](https://github.com/johansan/notebook-navigator/issues/623)
+  - [Search for exact matches instead of substrings](https://github.com/johansan/notebook-navigator/issues/675)
 - **Tag Filtering**
   - [Filter by "tags in current note" command](https://github.com/johansan/notebook-navigator/issues/298)
   - [Better tag filtering like Bear app](https://github.com/johansan/notebook-navigator/issues/341)
