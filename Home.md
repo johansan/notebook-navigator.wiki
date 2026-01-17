@@ -35,7 +35,6 @@ Updated January 17, 2026
 ### List Pane
 - **Custom file sort order** - Please see this post for details: https://github.com/johansan/notebook-navigator/issues/464. The main reasons for not adding custom sort order is (1) it will bloat the settings file since would have to save every sorted folder to the synced data.json file, and (2) it would decrease performance since it would add an extra layer between Obsidian and Notebook Navigator views. 
 - **Virtual folders**. Same as Custom file order - the entire folder contents have to be saved to the synced settings file - it doesn't scale well and limits would have to be put in place like max files per folder and max number of folders. See this FR for more details: [Virtual folders](https://github.com/johansan/notebook-navigator/issues/636)
-- **Excalidraw previews** - Not technically feasible without Excalidraw plugin saving PNGs. Contact Excalidraw author for support
 
 ### Obsidian Editor Integration (Out of Scope)
 - [Show NN tag colors in Obsidian editor tags](https://github.com/johansan/notebook-navigator/issues/287)
@@ -222,7 +221,6 @@ Updated January 17, 2026
 ### API Development
 - [Expose functionality to expand all folders to level 1, 2, 3](https://github.com/johansan/notebook-navigator/issues/566)
 - [Expose API for folder sorting providers](https://github.com/johansan/notebook-navigator/issues/286)
-- [Add Excalidraw featured image support](https://github.com/johansan/notebook-navigator/issues/384)
 
 ### Third-Party Plugin Support
 - [Hover Editor plugin hooks (CMD preview/float editor)](https://github.com/johansan/notebook-navigator/issues/173)
