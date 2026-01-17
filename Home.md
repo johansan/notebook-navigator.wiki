@@ -1,4 +1,3 @@
-
 # Index
 
 - **Forks and contributions** - this page
@@ -15,7 +14,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 
 # Notebook Navigator backlog
 
-Updated January 16, 2026
+Updated January 17, 2026
 
 ## SDK Features I would like to see in Obsidian
 - **Font scaling information**. Right now I have to add HTML probes during startup on Android to measure font scaling before the REACT view appears. Capacitor has a text zoom function and exposing it to plugins would be great. https://capacitorjs.com/docs/apis/text-zoom
@@ -91,27 +90,6 @@ Updated January 16, 2026
 **Finding things**
   - [Search bar in plugin settings](https://github.com/johansan/notebook-navigator/issues/472)
 
-## Commands & Keyboard
-
-### Keyboard Navigation
-- [Vim keybindings for navigation/file manipulation](https://github.com/johansan/notebook-navigator/issues/250)
-- [Add hotkey "Open all notes in new windows"](https://github.com/johansan/notebook-navigator/issues/491)
-- [Setting "short codes" as filters for Navigate to Folder menu](https://github.com/johansan/notebook-navigator/issues/647)
-
-## Plugin Integration
-
-### API Development
-- [Expose functionality to expand all folders to level 1, 2, 3](https://github.com/johansan/notebook-navigator/issues/566)
-- [Expose API for folder sorting providers](https://github.com/johansan/notebook-navigator/issues/286)
-- [Add Excalidraw featured image support](https://github.com/johansan/notebook-navigator/issues/384)
-
-### Third-Party Plugin Support
-- [Hover Editor plugin hooks (CMD preview/float editor)](https://github.com/johansan/notebook-navigator/issues/173)
-- [Supercharged Links plugin compatibility](https://github.com/johansan/notebook-navigator/issues/91)
-- [Allow custom scripts to be ran on folder rename](https://github.com/johansan/notebook-navigator/issues/570)
-- [Support 'Advanced Canvas' Tags](https://github.com/johansan/notebook-navigator/issues/616)
-
-
 ## Navigation Pane
 
 ### Folders
@@ -123,8 +101,10 @@ Updated January 16, 2026
 - **Sorting & Display**
   - [Default sorting settings for top-level and sub-folders](https://github.com/johansan/notebook-navigator/issues/290)
   - [Search/filter folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/293)
+  - [Hover over folder to search contents](https://github.com/johansan/notebook-navigator/issues/745)
 - **Navigation**
   - [Back and forward button anywhere on the navigator panel](https://github.com/johansan/notebook-navigator/issues/481)
+  - [Sub-setting for "Auto-reveal active note" to behave the same as the "Reveal File" command - always expanding to the exact folder or tag](https://github.com/johansan/notebook-navigator/issues/743)
 - **Commands**
   - [Add command: Duplicate folder](https://github.com/johansan/notebook-navigator/issues/441)
   - [Add command: Rename folder](https://github.com/johansan/notebook-navigator/issues/441)
@@ -186,10 +166,14 @@ Updated January 16, 2026
   - [Support Page Preview core plugin](https://github.com/johansan/notebook-navigator/issues/232)
   - [Add preview on hover (with ctrl/command key)](https://github.com/johansan/notebook-navigator/issues/191)
   - [Display local graph on local link hover over](https://github.com/johansan/notebook-navigator/issues/715)
+  - ['Feature Image' Icon for unsupported file types in Notes list pane](https://github.com/johansan/notebook-navigator/issues/682)
 - **Icons**
   - [Auto-icons for certain note types](https://github.com/johansan/notebook-navigator/issues/331)
   - [Ability to Set Default Note Icon for each file type](https://github.com/johansan/notebook-navigator/issues/655)
   - [Set icons  for each file type](https://github.com/johansan/notebook-navigator/issues/638)
+  - [Allow for colors when using Icons by file name](https://github.com/johansan/notebook-navigator/issues/738)
+- **Properties**
+  - [Rules when defining custom properties for the notes list](https://github.com/johansan/notebook-navigator/issues/739)
 - **File Information**
   - [Display file size in list pane](https://github.com/johansan/notebook-navigator/issues/235)
 - **Menus**
@@ -225,3 +209,24 @@ Updated January 16, 2026
 - **Search Integration**
   - [Send note to Obsidian search plugin](https://github.com/johansan/notebook-navigator/issues/342)
   - [Use Omnisearch Sorting for Omnisearch results](https://github.com/johansan/notebook-navigator/issues/488)
+
+## Commands & Keyboard
+
+### Keyboard Navigation
+- [Vim keybindings for navigation/file manipulation](https://github.com/johansan/notebook-navigator/issues/250)
+- [Add hotkey "Open all notes in new windows"](https://github.com/johansan/notebook-navigator/issues/491)
+- [Setting "short codes" as filters for Navigate to Folder menu](https://github.com/johansan/notebook-navigator/issues/647)
+
+## Plugin Integration
+
+### API Development
+- [Expose functionality to expand all folders to level 1, 2, 3](https://github.com/johansan/notebook-navigator/issues/566)
+- [Expose API for folder sorting providers](https://github.com/johansan/notebook-navigator/issues/286)
+- [Add Excalidraw featured image support](https://github.com/johansan/notebook-navigator/issues/384)
+
+### Third-Party Plugin Support
+- [Hover Editor plugin hooks (CMD preview/float editor)](https://github.com/johansan/notebook-navigator/issues/173)
+- [Supercharged Links plugin compatibility](https://github.com/johansan/notebook-navigator/issues/91)
+- [Allow custom scripts to be ran on folder rename](https://github.com/johansan/notebook-navigator/issues/570)
+- [Support 'Advanced Canvas' Tags](https://github.com/johansan/notebook-navigator/issues/616)
+
