@@ -17,6 +17,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 Updated January 17, 2026
 
 ## SDK Features I would like to see in Obsidian
+- **Option to move vault switcher and tab switcher to top of left pane**. Having them in the bottom makes it harder to use File Explorers since there is just too many interactive elements in one place.
 - **Font scaling information**. Right now I have to add HTML probes during startup on Android to measure font scaling before the REACT view appears. Capacitor has a text zoom function and exposing it to plugins would be great. https://capacitorjs.com/docs/apis/text-zoom
 - **Options to set default file explorer**. Basically being able to register a plugin as file explorer, and then pick the default one to use. Would affect clicking on breadcrumbs etc within Obsidian. Much better solution than me trying to monkey patch the entire Obsidian UI. Posted as official feature request at: https://forum.obsidian.md/t/set-default-file-explorer-internal-or-plugin-like-notebook-navigator/108593
 
