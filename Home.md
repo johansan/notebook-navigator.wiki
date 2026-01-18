@@ -1,3 +1,4 @@
+Updated January 18, 2026
 # Index
 
 - **Forks and contributions** - this page
@@ -11,17 +12,13 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - I do not provide support for forks (bugs, feature requests, merge coordination, or troubleshooting).
 - Forks of an actively maintained plugin are generally not accepted in the Obsidian Community Directory. In practice, directory forks are only considered in limited cases (abandoned original, full rewrite, or original author approval), per Obsidian staff guidance.
 - There is a high chance that features implemented in a fork will be implemented upstream soon, making the fork effort redundant.
+# SDK Features I would like to see in Obsidian
 
-# Notebook Navigator backlog
-
-Updated January 17, 2026
-
-## SDK Features I would like to see in Obsidian
-- **Option to move vault switcher and tab switcher to top of left pane**. Having them in the bottom makes it harder to use File Explorers since there is just too many interactive elements in one place. In the mean time use this CSS fix: https://www.reddit.com/r/ObsidianMD/comments/1qdwvqh/comment/nztdox5/?context=3
+- **Batch operations**, being able to move or delete multiple files at once. Currently Obsidian only supports single-file operations through the API, so when multi-selecting files and deleting them they are removed one at the time. I would very much like to see multi-file operations in the API.
 - **Font scaling information**. Right now I have to add HTML probes during startup on Android to measure font scaling before the REACT view appears. Capacitor has a text zoom function and exposing it to plugins would be great. https://capacitorjs.com/docs/apis/text-zoom
 - **Options to set default file explorer**. Basically being able to register a plugin as file explorer, and then pick the default one to use. Would affect clicking on breadcrumbs etc within Obsidian. Much better solution than me trying to monkey patch the entire Obsidian UI. Posted as official feature request at: https://forum.obsidian.md/t/set-default-file-explorer-internal-or-plugin-like-notebook-navigator/108593
 
-## Features that will not be added in the near future
+# Features that will not be added in the near future
 
 ### Core Architecture
 - **Mixed folders and files in same pane** - Will not implement built-in explorer style mixing. Use Shortcuts for pinning specific files
@@ -46,6 +43,8 @@ Updated January 17, 2026
 - [Click tag in editor to reveal in Notebook Navigator](https://github.com/johansan/notebook-navigator/issues/177)
 - [Automatically collapse (or open or leave as previous) YAML Properties when opening a Note](https://github.com/johansan/notebook-navigator/issues/603)
 - [Allow cancelling default openFile behavior for custom view compatibility](https://github.com/johansan/notebook-navigator/issues/643)
+
+# Notebook Navigator backlog
 
 ## Overall Interface
 
