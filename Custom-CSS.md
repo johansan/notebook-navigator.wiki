@@ -1,5 +1,29 @@
 # Theme tips
 
+## Resize left sidebar when toggling between single pane and dual pane modes
+
+Tip from https://github.com/johansan/notebook-navigator/issues/762
+
+```
+module.exports = async (params) => {
+	const nnContainer = document.querySelector(".nn-split-container.nn-desktop");
+	const oSidebar = document.querySelector(".workspace-split.mod-left-split"); //obsidian left sidebar container
+
+	if (!nnContainer || !oSidebar) return;
+
+	if (nnContainer.classList.contains("nn-dual-pane") && nnContainer.classList.contains("nn-orientation-horizontal")) {
+		//dual panes
+		oSidebar.style.width = "600px";
+		const nnNavPanel = document.querySelector(".nn-navigation-pane");
+		if (nnNavPanel) nnNavPanel.style.width = "250px";
+	} else {
+		//single pane
+		oSidebar.style.width = "300px";
+	}
+	nnContainer.focus();
+};
+```
+
 ## Move Obsidian 1.11 vault switcher and tab switcher back to top
 
 Obsidian 1.11 moved the tab switcher and vault switcher to the bottom of the left pane, which works pretty poorly with Notebook Navigator. [Obsidian CEO kepano posted a fix for it](https://www.reddit.com/r/ObsidianMD/comments/1qdwvqh/comment/nztdox5/?context=3), just paste the following into your obsidian.css file to move vault switcher and tab switcher back to top:
