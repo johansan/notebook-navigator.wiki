@@ -1,4 +1,5 @@
-Updated January 18, 2026
+
+Updated January 24, 2026
 # Index
 
 - **Forks and contributions** - this page
@@ -91,6 +92,9 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 
 ## Navigation Pane
 
+### Overall structure
+- [Visual interleaving of tags and folders in the navigation pane](https://github.com/johansan/notebook-navigator/issues/769)
+
 ### Folders
 - **Organization**
   - [Reorder vault profiles](https://github.com/johansan/notebook-navigator/issues/495)
@@ -101,6 +105,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
   - [Default sorting settings for top-level and sub-folders](https://github.com/johansan/notebook-navigator/issues/290)
   - [Search/filter folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/293)
   - [Hover over folder to search contents](https://github.com/johansan/notebook-navigator/issues/745)
+  - [Descending folder sorting Z to A](https://github.com/johansan/notebook-navigator/issues/757)
 - **Navigation**
   - [Back and forward button anywhere on the navigator panel](https://github.com/johansan/notebook-navigator/issues/481)
   - [Sub-setting for "Auto-reveal active note" to behave the same as the "Reveal File" command - always expanding to the exact folder or tag](https://github.com/johansan/notebook-navigator/issues/743)
@@ -149,6 +154,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
   - [Interactive pane for connections/wikilinks/tags](https://github.com/johansan/notebook-navigator/issues/129)
   - [API support for additional sources beyond tags and files](https://github.com/johansan/notebook-navigator/issues/518) 
   - [Property filtering with results displayed via native Obsidian Bases](https://github.com/johansan/notebook-navigator/issues/584)
+  - [Select any frontmatter key instead of default tags](https://github.com/johansan/notebook-navigator/issues/759)
 
 ## List Pane
 
@@ -171,6 +177,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
   - [Ability to Set Default Note Icon for each file type](https://github.com/johansan/notebook-navigator/issues/655)
   - [Set icons  for each file type](https://github.com/johansan/notebook-navigator/issues/638)
   - [Allow for colors when using Icons by file name](https://github.com/johansan/notebook-navigator/issues/738)
+  - [Use tag icons for file icons](https://github.com/johansan/notebook-navigator/issues/746)
 - **Properties**
   - [Rules when defining custom properties for the notes list](https://github.com/johansan/notebook-navigator/issues/739)
 - **File Information**
@@ -178,6 +185,9 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - **Menus**
   - [On Mac, instead of "Open in Finder" -> "Open in PathFinder"](https://github.com/johansan/notebook-navigator/issues/686)
   - [Add a right-menu item to create folder note](https://github.com/johansan/notebook-navigator/issues/673)
+- **Sorting**
+  - [Generate a note from folder contents (respecting sort order)](https://github.com/johansan/notebook-navigator/issues/768)
+  - [Drag-to-reorder that writes back to a numeric frontmatter sort field](https://github.com/johansan/notebook-navigator/issues/767)
 
 ### File Management
 - **Editing**
@@ -201,6 +211,8 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
   - [Support \`path\` in Search](https://github.com/johansan/notebook-navigator/issues/565)
   - [Search the full content, just not the title](https://github.com/johansan/notebook-navigator/issues/623)
   - [Search for exact matches instead of substrings](https://github.com/johansan/notebook-navigator/issues/675)
+  - [Search for specific dates or date intervals](https://github.com/johansan/notebook-navigator/issues/763)
+  - [Calendar-driven search (show all notes by day/week/month)](https://github.com/johansan/notebook-navigator/issues/774)
 - **Tag Filtering**
   - [Filter by "tags in current note" command](https://github.com/johansan/notebook-navigator/issues/298)
   - [Better tag filtering like Bear app](https://github.com/johansan/notebook-navigator/issues/341)
@@ -215,6 +227,9 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Vim keybindings for navigation/file manipulation](https://github.com/johansan/notebook-navigator/issues/250)
 - [Add hotkey "Open all notes in new windows"](https://github.com/johansan/notebook-navigator/issues/491)
 - [Setting "short codes" as filters for Navigate to Folder menu](https://github.com/johansan/notebook-navigator/issues/647)
+
+### Mouse and keyboard combinations
+- [Add Ctrl+Alt+Click and Ctrl+Shift+Click for open to the right / next to current note](https://github.com/johansan/notebook-navigator/issues/751)
 
 ## Plugin Integration
 
