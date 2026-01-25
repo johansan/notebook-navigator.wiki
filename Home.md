@@ -1,5 +1,4 @@
-
-Updated January 24, 2026
+Updated January 25, 2026
 # Index
 
 - **Forks and contributions** - this page
@@ -79,6 +78,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
   - [Explicitness on link syntax rename](https://github.com/johansan/notebook-navigator/issues/598)
 - **Menus**
   - [Ability to tailor context menu](https://github.com/johansan/notebook-navigator/issues/591)
+  - [Custom/External Right-Click Menu Entries](https://github.com/johansan/notebook-navigator/issues/775)
 - **Other Features**
   - [Open with external program menu option](https://github.com/johansan/notebook-navigator/issues/213)
   - [Undo move and tag changes with Ctrl+Z](https://github.com/johansan/notebook-navigator/issues/223)
