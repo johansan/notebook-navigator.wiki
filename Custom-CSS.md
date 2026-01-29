@@ -1,5 +1,29 @@
 # Theme tips
 
+## Make Notebook Navigator backgrounds transparent
+
+Copy this to your obsidian.css file and enable "Settings > Appearance > Translucent window" in Obsidian for transparent background.
+
+```
+  body {                                                                                                                                                        
+      .notebook-navigator,                                                                                                                                      
+      .nn-navigation-pane,                                                                                                                                      
+      .nn-navigation-pane .nn-pane-header,                                                                                                                      
+      .nn-navigation-pane-scroller,                                                                                                                             
+      .nn-list-pane,                                                                                                                                            
+      .nn-list-pane .nn-pane-header,                                                                                                                            
+      .nn-list-pane-scroller,                                                                                                                                   
+      .nn-list-title-area,                                                                                                                                      
+      .nn-vault-title-area,                                                                                                                                     
+      .nn-shortcut-pinned,                                                                                                                                      
+      .nn-navigation-calendar-overlay,                                                                                                                          
+      .nn-nav-banner-image {                                                                                                                                    
+          background-color: transparent !important;                                                                                                             
+      }                                                                                                                                                         
+  }  
+```
+  
+
 ## Resize left sidebar when toggling between single pane and dual pane modes
 
 Tip from https://github.com/johansan/notebook-navigator/issues/762
@@ -22,56 +46,6 @@ module.exports = async (params) => {
 	}
 	nnContainer.focus();
 };
-```
-
-## Move Obsidian 1.11 vault switcher and tab switcher back to top
-
-Obsidian 1.11 moved the tab switcher and vault switcher to the bottom of the left pane, which works pretty poorly with Notebook Navigator. [Obsidian CEO kepano posted a fix for it](https://www.reddit.com/r/ObsidianMD/comments/1qdwvqh/comment/nztdox5/?context=3), just paste the following into your obsidian.css file to move vault switcher and tab switcher back to top:
-
-```
-/* Move the vault switcher and settings button to the top */
-.is-phone {
-  .workspace-drawer-header {
-    order: 0;
-    padding-top: 0;
-    padding-bottom: 16px;
-    padding-inline-start: 20px;
-  }
-  .workspace-drawer-inner {
-    padding-bottom: calc(max(var(--safe-area-inset-bottom), var(--size-4-4)) - var(--keyboard-height)); 
-  }
-}
-
-/* Move the tab switcher to the top */
-.is-phone {
-  .workspace-drawer-tab-options {
-    order: 0;
-  }
-  .workspace-drawer-tab-options-list {
-    padding-top: var(--touch-size-l);
-    padding-bottom: var(--size-4-2);
-    bottom: unset;
-    top: 0;
-  }
-}
-```
-
-## Disable navpane and listpane scolling lists to go behind headers
-
-If you do not want the scrollpanes to go behind the headers you can use this snippet. Just note it will break pinning shortcuts.
-(Discord/rotane)
-
-```
-.nn-navigation-pane-scroller,
-.nn-list-pane-scroller {
-    margin-top: 32px;
-}
-
-.nn-navigation-pane-scroller .nn-navigation-pane-overlay,
-.nn-list-pane-scroller .nn-list-pane-overlay {
-    position: fixed;
-    width: 100%;
-}
 ```
 
 ## Disable list pane indenting when showing file icons
