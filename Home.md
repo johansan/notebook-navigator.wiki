@@ -1,5 +1,6 @@
 
 Updated February 9, 2026
+
 # Index
 
 - **Forks and contributions** - this page
@@ -120,6 +121,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 ### Folder Notes
 - **Display Options**
   - [Show folder notes in subfolders when descendants is off](https://github.com/johansan/notebook-navigator/issues/288)
+  - [Display Folder Notes in parent folders without showing other descendant notes](https://github.com/johansan/notebook-navigator/issues/819)
   - [Support folder notes in parent folder location](https://github.com/johansan/notebook-navigator/issues/387)
   - [Allow custom name field in folder note for display name](https://github.com/johansan/notebook-navigator/issues/579)
 - **Organization**
