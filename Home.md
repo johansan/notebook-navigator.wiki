@@ -24,17 +24,15 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 # Features that will not be added in the near future
 
 ### Core Architecture
-- **Mixed folders and files in same pane** - Will not implement built-in explorer style mixing. Use Shortcuts for pinning specific files
-- **Monkey-patching or DOM-hacks** - No features that hack into the Obsidian editor internals
+- **Mixed folders and files in same pane** - To implement this I would have to create a new root container, basically an entire new user experience. It's a massive task and I am not even sure it would make sense to have this in the same plugin. Currently this is not my main focus, but I might look into this in the future.
+- **Monkey-patching or DOM-hacks** - I will avoid features that hack into the Obsidian editor internals. Main reason is I do not want to spend my time debugging plugin conflicts and race conditions or patching internal Obsidian changes.
 - **Separate zoom levels for navigation and list pane** - Not technically possible, I can only set one zoom level for the plugin
 
 ### Navigation Pane
 - **Show files in the .trash folder** - There are many reasons for not showing a "🗑️ Trash" folder in Notebook Navigator. Files in Obsidian trash folder are not TFile / TFolder references and has to be read like an external folder. This means we will receive no file update events from Obsidian and have to manage everything within this folder manually. If Obsidian in the future adds support for the .trash folder to the Vault so files in it are indexed and events are firing then it would be extremely simple to add a "🗑️ Trash" folder to view and undelete files.
 - **Drag folders to Obsidian canvas documents** - See https://github.com/johansan/notebook-navigator/issues/555. The problem is the way this works within Obsidian. Obsidian builds the entire payload in the drag-target. A better solution would have been to just drag the folder name and then allow Canvas to traverse and ge the notes. But this is not how it's done. Implementing this means Notebook Navigator would have to traverse the entire folder tree when users start dragging, filtering for hidden folders and notes, and builds a stringified list of notes. It scales very poorly.
-- **Create notes when tags are selected, allowing for 100% tag based workflow**. See [\[FR\] Create new notes while focus is on a tag · Issue #705 · johansan/notebook-navigator · GitHub](https://github.com/johansan/notebook-navigator/issues/705) . This is not technically possible without breaking other plugins like Templater.
 
 ### List Pane
-- **Custom file sort order** - Please see this post for details: https://github.com/johansan/notebook-navigator/issues/464. The main reasons for not adding custom sort order is (1) it will bloat the settings file since would have to save every sorted folder to the synced data.json file, and (2) it would decrease performance since it would add an extra layer between Obsidian and Notebook Navigator views. 
 - **Virtual folders**. Same as Custom file order - the entire folder contents have to be saved to the synced settings file - it doesn't scale well and limits would have to be put in place like max files per folder and max number of folders. See this FR for more details: [Virtual folders](https://github.com/johansan/notebook-navigator/issues/636)
 
 ### Obsidian Editor Integration (Out of Scope)
