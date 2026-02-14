@@ -1,5 +1,5 @@
 
-Updated February 9, 2026
+Updated February 14, 2026
 
 # Index
 
@@ -19,6 +19,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - **Batch operations**, being able to move or delete multiple files at once. Currently Obsidian only supports single-file operations through the API, so when multi-selecting files and deleting them they are removed one at the time. I would very much like to see multi-file operations in the API.
 - **Font scaling information**. Right now I have to add HTML probes during startup on Android to measure font scaling before the REACT view appears. Capacitor has a text zoom function and exposing it to plugins would be great. https://capacitorjs.com/docs/apis/text-zoom
 - **Options to set default file explorer**. Basically being able to register a plugin as file explorer, and then pick the default one to use. Would affect clicking on breadcrumbs etc within Obsidian. Much better solution than me trying to monkey patch the entire Obsidian UI. Posted as official feature request at: https://forum.obsidian.md/t/set-default-file-explorer-internal-or-plugin-like-notebook-navigator/108593
+- **Expose the Page preview core plugin as SDK**. Being able to render a page preview thumbnail through API like the "Page preview" core plugin. Would make it possible for plugins to show page previews too.
 
 # Features that will not be added in the near future
 
