@@ -76,6 +76,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
   - [Add Dashboard Icons pack](https://github.com/johansan/notebook-navigator/issues/396)
   - [Add selfhst/icons pack](https://github.com/johansan/notebook-navigator/issues/397)
   - [Support for using Nerd Fonts as a source for icons](https://github.com/johansan/notebook-navigator/issues/525) 
+  - [regex-based colors and icons](https://github.com/johansan/notebook-navigator/issues/860)
 - **Modals**
   - [Explicitness on link syntax rename](https://github.com/johansan/notebook-navigator/issues/598)
 - **Menus**
@@ -85,6 +86,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
   - [Open with external program menu option](https://github.com/johansan/notebook-navigator/issues/213)
   - [Undo move and tag changes with Ctrl+Z](https://github.com/johansan/notebook-navigator/issues/223)
   - [Optional section showing currently open notes](https://github.com/johansan/notebook-navigator/issues/381)
+  - [Allow moving of toolbar buttons](https://github.com/johansan/notebook-navigator/issues/863)
 
 ### Settings
 **Filters**
