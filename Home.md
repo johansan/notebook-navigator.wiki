@@ -189,10 +189,12 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
   - [Allow for colors when using Icons by file name](https://github.com/johansan/notebook-navigator/issues/738)
   - [Use tag icons for file icons](https://github.com/johansan/notebook-navigator/issues/746)
   - [Add tag icons to the tags on notes itself](https://github.com/johansan/notebook-navigator/issues/827)
+  - [Apply tag icon and colors to notes with that tag](https://github.com/johansan/notebook-navigator/issues/865)
 - **Properties**
   - [Rules when defining custom properties for the notes list](https://github.com/johansan/notebook-navigator/issues/739)
 - **File Information**
   - [Display file size in list pane](https://github.com/johansan/notebook-navigator/issues/235)
+  - [Display aliases as a secondary smaller title in the list pane](https://github.com/johansan/notebook-navigator/issues/868)
 - **Menus**
   - [On Mac, instead of "Open in Finder" -> "Open in PathFinder"](https://github.com/johansan/notebook-navigator/issues/686)
   - [Add a right-menu item to create folder note](https://github.com/johansan/notebook-navigator/issues/673)
