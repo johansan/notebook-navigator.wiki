@@ -1,5 +1,5 @@
 
-Updated February 14, 2026
+Updated February 16, 2026
 
 # Index
 
@@ -152,7 +152,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 
 ### Calendar
 - [Weekly/Monthly/Yearly notes](https://github.com/johansan/notebook-navigator/issues/714)
-- [Make mobile calendar appear in right panel](https://github.com/johansan/notebook-navigator/issues/734)
+- [Allow calendar to be displayed above the navigation pane instead of below](https://github.com/johansan/notebook-navigator/issues/853)
 
 ### Smart Folders / Property-based hierarchy / Bases (Third Context Type)
 - **Saved Searches & Dynamic Views**
