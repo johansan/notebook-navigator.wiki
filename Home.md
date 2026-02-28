@@ -53,13 +53,14 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Always start in specific folder or root](https://github.com/johansan/notebook-navigator/issues/186)
 - [Use ! as a prefix in filters to re-include hidden files/tags/folders](https://github.com/johansan/notebook-navigator/issues/724)
 - [Search bar in plugin settings](https://github.com/johansan/notebook-navigator/issues/472)
-- [RGBA value input fields (R, G, B, A) not only HEX](https://github.com/johansan/notebook-navigator/issues/434)
+- [Explicitness on link syntax rename](https://github.com/johansan/notebook-navigator/issues/598)
+
+## Customization
+
 - [Make text font size themable](https://github.com/johansan/notebook-navigator/issues/230)
 - [Add Obsidian theme colors to color picker](https://github.com/johansan/notebook-navigator/issues/685)
 - [Ability to tailor context menu](https://github.com/johansan/notebook-navigator/issues/591)
-- [Custom/External Right-Click Menu Entries](https://github.com/johansan/notebook-navigator/issues/775)
 - [Allow moving of toolbar buttons](https://github.com/johansan/notebook-navigator/issues/863)
-- [Explicitness on link syntax rename](https://github.com/johansan/notebook-navigator/issues/598)
 
 ## Navigation
 
@@ -68,10 +69,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Dynamic banner from note/folder property](https://github.com/johansan/notebook-navigator/issues/427)
 - [Command to toggle banner on/off](https://github.com/johansan/notebook-navigator/issues/432)
 - [Back and forward button anywhere on the navigator panel](https://github.com/johansan/notebook-navigator/issues/481)
-- [Sub-setting for "Auto-reveal active note" to behave the same as the "Reveal File" command - always expanding to the exact folder or tag](https://github.com/johansan/notebook-navigator/issues/743)
-- [Visual interleaving of tags and folders in the navigation pane](https://github.com/johansan/notebook-navigator/issues/769)
 - [Optional section showing currently open notes](https://github.com/johansan/notebook-navigator/issues/381)
-- [Open with external program menu option](https://github.com/johansan/notebook-navigator/issues/213)
 - [Undo move and tag changes with Ctrl+Z](https://github.com/johansan/notebook-navigator/issues/223)
 
 ## Shortcuts & Recent Files
@@ -82,19 +80,19 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 
 ## Folders
 
-- [Reorder vault profiles](https://github.com/johansan/notebook-navigator/issues/495)
 - [Multi-select support for folders](https://github.com/johansan/notebook-navigator/issues/291)
 - [Support for pinning subfolders to the top in folders](https://github.com/johansan/notebook-navigator/issues/928)
 - [Color-based folder filtering system](https://github.com/johansan/notebook-navigator/issues/292)
 - [Add "Auto Collapse Folder" mode for folder navigation](https://github.com/johansan/notebook-navigator/issues/465)
-- [Default sorting settings for top-level and sub-folders](https://github.com/johansan/notebook-navigator/issues/290)
 - [Search/filter folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/293)
 - [Hover over folder to search contents](https://github.com/johansan/notebook-navigator/issues/745)
-- [Descending folder sorting Z to A](https://github.com/johansan/notebook-navigator/issues/757)
 - [Custom Folder Styling Based on Substring Rules](https://github.com/johansan/notebook-navigator/issues/816)
 - [Custom Folder Icons Based on Substring Rules](https://github.com/johansan/notebook-navigator/issues/815)
 - [Add command: Duplicate folder](https://github.com/johansan/notebook-navigator/issues/441)
 - [Add command: Rename folder](https://github.com/johansan/notebook-navigator/issues/441)
+
+## Folder notes
+
 - [Show folder notes in subfolders when descendants is off](https://github.com/johansan/notebook-navigator/issues/288)
 - [Display Folder Notes in parent folders without showing other descendant notes](https://github.com/johansan/notebook-navigator/issues/819)
 - [Support folder notes in parent folder location](https://github.com/johansan/notebook-navigator/issues/387)
@@ -116,13 +114,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 
 ## Properties
 
-- [Bases/Smart Folders like Apple Notes (saved searches)](https://github.com/johansan/notebook-navigator/issues/204)
-- [Bases views visible under each base in navigation](https://github.com/johansan/notebook-navigator/issues/448)
-- [Property-based navigation system](https://github.com/johansan/notebook-navigator/issues/126)
-- [Interactive pane for connections/wikilinks/tags](https://github.com/johansan/notebook-navigator/issues/129)
-- [API support for additional sources beyond tags and files](https://github.com/johansan/notebook-navigator/issues/518)
-- [Property filtering with results displayed via native Obsidian Bases](https://github.com/johansan/notebook-navigator/issues/584)
-- [Select any frontmatter key instead of default tags](https://github.com/johansan/notebook-navigator/issues/759)
+-
 
 ## File List
 
@@ -133,8 +125,6 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Large & Medium thumbnail view options](https://github.com/johansan/notebook-navigator/issues/429)
 - [Render image previews from URL properties](https://github.com/johansan/notebook-navigator/issues/322)
 - [Make wikilinks in preview text clickable](https://github.com/johansan/notebook-navigator/issues/130)
-- [Support Page Preview core plugin](https://github.com/johansan/notebook-navigator/issues/232)
-- [Add preview on hover (with ctrl/command key)](https://github.com/johansan/notebook-navigator/issues/191)
 - [Display local graph on local link hover over](https://github.com/johansan/notebook-navigator/issues/715)
 - ['Feature Image' Icon for unsupported file types in Notes list pane](https://github.com/johansan/notebook-navigator/issues/682)
 - [Display file size in list pane](https://github.com/johansan/notebook-navigator/issues/235)
@@ -155,24 +145,17 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [New group option: Group by File Type](https://github.com/johansan/notebook-navigator/issues/926)
 - [Remember last selected file for each folder](https://github.com/johansan/notebook-navigator/issues/451)
 - [Prevent already open file from opening in new tab](https://github.com/johansan/notebook-navigator/issues/143)
-- [Keyboard navigation - open notes with ENTER](https://github.com/johansan/notebook-navigator/issues/233)
 - [Add "sticky" option to pinned notes in list pane](https://github.com/johansan/notebook-navigator/issues/500)
 
 ## Icons
 
 - [Add synced favorite icons to the icon picker (save/remove favorite icon)](https://github.com/johansan/notebook-navigator/issues/544)
-- [Custom icons from SVG images](https://github.com/johansan/notebook-navigator/issues/284)
-- [Import custom SVG icons](https://github.com/johansan/notebook-navigator/issues/261)
 - [Add Dashboard Icons pack](https://github.com/johansan/notebook-navigator/issues/396)
 - [Add selfhst/icons pack](https://github.com/johansan/notebook-navigator/issues/397)
 - [Support for using Nerd Fonts as a source for icons](https://github.com/johansan/notebook-navigator/issues/525)
 - [regex-based colors and icons](https://github.com/johansan/notebook-navigator/issues/860)
-- [Auto-icons for certain note types](https://github.com/johansan/notebook-navigator/issues/331)
-- [Ability to Set Default Note Icon for each file type](https://github.com/johansan/notebook-navigator/issues/655)
-- [Set icons for each file type](https://github.com/johansan/notebook-navigator/issues/638)
 - [Allow for colors when using Icons by file name](https://github.com/johansan/notebook-navigator/issues/738)
 - [Use tag icons for file icons](https://github.com/johansan/notebook-navigator/issues/746)
-- [Add tag icons to the tags on notes itself](https://github.com/johansan/notebook-navigator/issues/827)
 - [Apply tag icon and colors to notes with that tag](https://github.com/johansan/notebook-navigator/issues/865)
 
 ## Search
@@ -194,7 +177,6 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 
 ## Calendar
 
-- [Weekly/Monthly/Yearly notes](https://github.com/johansan/notebook-navigator/issues/714)
 - [Allow calendar to be displayed above the navigation pane instead of below](https://github.com/johansan/notebook-navigator/issues/853)
 
 ## Keyboard & Commands
