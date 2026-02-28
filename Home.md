@@ -228,6 +228,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
   - [[Search for exact matches instead of substrings](https://github.com/johansan/notebook-navigator/issues/675)](https://github.com/johansan/notebook-navigator/issues/675)
   - [[Search for specific dates or date intervals](https://github.com/johansan/notebook-navigator/issues/763)](https://github.com/johansan/notebook-navigator/issues/763)
   - [[Calendar-driven search (show all notes by day/week/month)](https://github.com/johansan/notebook-navigator/issues/774)](https://github.com/johansan/notebook-navigator/issues/774)
+  - [[Quick access to current-context search filters](https://github.com/johansan/notebook-navigator/issues/907)](https://github.com/johansan/notebook-navigator/issues/907)
 - **Tag Filtering**
   - [[Filter by "tags in current note" command](https://github.com/johansan/notebook-navigator/issues/298)](https://github.com/johansan/notebook-navigator/issues/298)
   - [[Better tag filtering like Bear app](https://github.com/johansan/notebook-navigator/issues/341)](https://github.com/johansan/notebook-navigator/issues/341)
