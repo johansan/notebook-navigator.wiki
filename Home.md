@@ -2,8 +2,13 @@ Updated March 16, 2026
 
 # Index
 
-- **Forks and contributions** - this page
-- **Notebook Navigator backlog** - this page
+This page
+- **Forks and contributions** 
+- **Features that will not be added in the near future**
+- **SDK Features I would like to see in Obsidian**
+- **Notebook Navigator backlog**
+
+Other pages
 - [[[Custom CSS](https://github.com/johansan/notebook-navigator/wiki/Home/Custom%20CSS)]] - Handy CSS snippets to make Notebook Navigator work better with some themes.
 
 # Forks and contributions (please read this first)
