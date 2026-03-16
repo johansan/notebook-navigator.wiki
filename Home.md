@@ -160,13 +160,16 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 ## Icons
 
 - [Add synced favorite icons to the icon picker (save/remove favorite icon)](https://github.com/johansan/notebook-navigator/issues/544)
-- [Add Dashboard Icons pack](https://github.com/johansan/notebook-navigator/issues/396)
-- [Add selfhst/icons pack](https://github.com/johansan/notebook-navigator/issues/397)
-- [Support for using Nerd Fonts as a source for icons](https://github.com/johansan/notebook-navigator/issues/525)
 - [regex-based colors and icons](https://github.com/johansan/notebook-navigator/issues/860)
 - [Allow for colors when using Icons by file name](https://github.com/johansan/notebook-navigator/issues/738)
 - [Use tag icons for file icons](https://github.com/johansan/notebook-navigator/issues/746)
 - [Apply tag icon and colors to notes with that tag](https://github.com/johansan/notebook-navigator/issues/865)
+
+**Icon packs**
+- [Add Dashboard Icons pack](https://github.com/johansan/notebook-navigator/issues/396)
+- [Add selfhst/icons pack](https://github.com/johansan/notebook-navigator/issues/397)
+- [Support for using Nerd Fonts as a source for icons](https://github.com/johansan/notebook-navigator/issues/525)
+- [Add Lucide Lab icon pack](https://github.com/johansan/notebook-navigator/issues/953)
 
 ## Search
 
