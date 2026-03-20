@@ -160,6 +160,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Prevent already open file from opening in new tab](https://github.com/johansan/notebook-navigator/issues/143)
 - [Add "sticky" option to pinned notes in list pane](https://github.com/johansan/notebook-navigator/issues/500)
 - [Per-note and per-folder view mode override on open](https://github.com/johansan/notebook-navigator/issues/950)
+- [Per-extension icon color in file type icon map](https://github.com/johansan/notebook-navigator/issues/980)
 
 ## Icons
 
