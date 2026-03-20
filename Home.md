@@ -1,5 +1,5 @@
 
-Updated March 16, 2026
+Updated March 20, 2026
 
 # Index
 
@@ -124,6 +124,10 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 ## Properties
 
 - [Bulk Rename / Replace Property Values Across Notes](https://github.com/johansan/notebook-navigator/issues/945)
+
+## Tasks
+
+- [Support for Global Filter #task](https://github.com/johansan/notebook-navigator/issues/972)
 
 ## File List
 
