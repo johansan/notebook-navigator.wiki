@@ -1,5 +1,5 @@
 
-Updated March 20, 2026
+Updated March 23, 2026
 
 # Index
 
@@ -79,6 +79,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Back and forward button anywhere on the navigator panel](https://github.com/johansan/notebook-navigator/issues/481)
 - [Optional section showing currently open notes](https://github.com/johansan/notebook-navigator/issues/381)
 - [Undo move and tag changes with Ctrl+Z](https://github.com/johansan/notebook-navigator/issues/223)
+-  [Add commands for Back and Forward](https://github.com/johansan/notebook-navigator/issues/976)
 
 ## Shortcuts & Recent Files
 
