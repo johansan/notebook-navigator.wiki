@@ -1,5 +1,4 @@
-
-Updated March 23, 2026
+Updated April 1, 2026
 
 # Index
 
@@ -128,7 +127,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 
 ## Tasks
 
-- [Support for Global Filter #task](https://github.com/johansan/notebook-navigator/issues/972)
+- [Support for Global Filter tasks](https://github.com/johansan/notebook-navigator/issues/972)
 
 ## File List
 
@@ -146,6 +145,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Rules when defining custom properties for the notes list](https://github.com/johansan/notebook-navigator/issues/739)
 - [On Mac, instead of "Open in Finder" -> "Open in PathFinder"](https://github.com/johansan/notebook-navigator/issues/686)
 - [Add a right-menu item to create folder note](https://github.com/johansan/notebook-navigator/issues/673)
+- [Sort by different attributes in different folders](https://github.com/johansan/notebook-navigator/issues/1008)
 
 ## Files
 
