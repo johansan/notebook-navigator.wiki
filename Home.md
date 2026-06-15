@@ -106,6 +106,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Enable tag "aliases" in the tag tree view](https://github.com/johansan/notebook-navigator/issues/582)
 - [Only show tags present in current folder](https://github.com/johansan/notebook-navigator/issues/558)
 - [Implement "tag notes" like Tag Wrangler](https://github.com/johansan/notebook-navigator/issues/446)
+- [Icon inheritance in tag hierarchy](https://github.com/johansan/notebook-navigator/issues/1232)
 
 ## Properties
 
@@ -134,6 +135,8 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Add a right-menu item to create folder note](https://github.com/johansan/notebook-navigator/issues/673)
 - [Sort by different attributes in different folders](https://github.com/johansan/notebook-navigator/issues/1008)
 - [Show selected note count during multi-select](https://github.com/johansan/notebook-navigator/issues/1205)
+- [Uniform thumbnails — custom aspect ratio and same size always](https://github.com/johansan/notebook-navigator/issues/1242)
+- [File Stacks / Stackable Notes](https://github.com/johansan/notebook-navigator/issues/1236)
 
 ## Files
 
