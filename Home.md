@@ -1,5 +1,5 @@
 
-Updated June 15, 2026
+Updated June 18, 2026
 
 # Index
 
@@ -26,6 +26,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - **Options to set default file explorer**. Basically being able to register a plugin as file explorer, and then pick the default one to use. Would affect clicking on breadcrumbs etc within Obsidian. Much better solution than me trying to monkey patch the entire Obsidian UI. Posted as official feature request at: https://forum.obsidian.md/t/set-default-file-explorer-internal-or-plugin-like-notebook-navigator/108593
 - **Show files in the .trash folder** - There are many reasons for not showing a "🗑️ Trash" folder in Notebook Navigator. Files in Obsidian trash folder are not TFile / TFolder references and has to be read like an external folder. This means we will receive no file update events from Obsidian and have to manage everything within this folder manually. If Obsidian in the future adds support for the .trash folder to the Vault so files in it are indexed and events are firing then it would be extremely simple to add a "🗑️ Trash" folder to view and undelete files, so users do not have to go to the file explorer navigating a hidden folder.
 - **Expose the Page preview core plugin as SDK**. Being able to render a page preview thumbnail through API like the "Page preview" core plugin. Would make it possible for plugins to show page previews too.
+- **Stable file IDs.** Would help with file operations like rename and move.
 
 ### Obsidian Editor Integration (Out of Scope)
 - [Show NN tag colors in Obsidian editor tags](https://github.com/johansan/notebook-navigator/issues/287)
@@ -200,6 +201,10 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 ## Drag& Drop
 
 - [Drag folder to canvas](https://github.com/johansan/notebook-navigator/issues/555). The problem is the way this works within Obsidian. Obsidian builds the entire payload in the drag-target. A better solution would have been to just drag the folder name and then allow Canvas to traverse and ge the notes. But this is not how it's done. Implementing this means Notebook Navigator would have to traverse the entire folder tree when users start dragging, filtering for hidden folders and notes, and builds a stringified list of notes. It scales very poorly.
+
+## Sort
+
+- [Option to save sort order not in files, but in config or folders](https://github.com/johansan/notebook-navigator/issues/1258). Problem is Obsidian does not expose stable file IDs. Which means that renaming files would also need this config file to be updated, not only for reordering. That makes it quite messy. Also, current reorder system works for folders, tags and properties. Storing in config file would only work for folders. Storing in plugin settings would bloat the settings file. I could have a separate folder with all configuration files to make it work with tags and properties, but that would be messy and error-sync-prone too.
 
 ## API & Plugin Integration
 
