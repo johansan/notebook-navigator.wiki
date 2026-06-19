@@ -1,5 +1,5 @@
 
-Updated June 18, 2026
+Updated June 19, 2026
 
 # Index
 
@@ -54,6 +54,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Add Obsidian theme colors to color picker](https://github.com/johansan/notebook-navigator/issues/685)
 - [Ability to tailor context menu](https://github.com/johansan/notebook-navigator/issues/591)
 - [Allow moving of toolbar buttons](https://github.com/johansan/notebook-navigator/issues/863)
+- [Folder's colors for light and dark mode](https://github.com/johansan/notebook-navigator/issues/1264)
 
 ## Navigation
 
