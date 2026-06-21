@@ -1,5 +1,5 @@
 
-Updated June 19, 2026
+Updated June 21, 2026
 
 # Index
 
@@ -27,6 +27,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - **Show files in the .trash folder** - There are many reasons for not showing a "🗑️ Trash" folder in Notebook Navigator. Files in Obsidian trash folder are not TFile / TFolder references and has to be read like an external folder. This means we will receive no file update events from Obsidian and have to manage everything within this folder manually. If Obsidian in the future adds support for the .trash folder to the Vault so files in it are indexed and events are firing then it would be extremely simple to add a "🗑️ Trash" folder to view and undelete files, so users do not have to go to the file explorer navigating a hidden folder.
 - **Expose the Page preview core plugin as SDK**. Being able to render a page preview thumbnail through API like the "Page preview" core plugin. Would make it possible for plugins to show page previews too.
 - **Stable file IDs.** Would help with file operations like rename and move.
+- **Property types**. I would love to be able to read app.metadataCache.app.metadataTypeManager.types through a public API.
 
 ### Obsidian Editor Integration (Out of Scope)
 - [Show NN tag colors in Obsidian editor tags](https://github.com/johansan/notebook-navigator/issues/287)
@@ -113,6 +114,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 ## Properties
 
 - [Bulk Rename / Replace Property Values Across Notes](https://github.com/johansan/notebook-navigator/issues/945)
+- [Formatting for property values/datetime in the list pane](https://github.com/johansan/notebook-navigator/issues/1273) - Need Obsidian to expose app.metadataCache.app.metadataTypeManager.types for plugins
 
 ## Tasks
 
