@@ -1,5 +1,5 @@
 
-Updated June 21, 2026
+Updated June 25, 2026
 
 # Index
 
@@ -56,6 +56,10 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Ability to tailor context menu](https://github.com/johansan/notebook-navigator/issues/591)
 - [Allow moving of toolbar buttons](https://github.com/johansan/notebook-navigator/issues/863)
 - [Folder's colors for light and dark mode](https://github.com/johansan/notebook-navigator/issues/1264)
+
+## Mobile
+
+- [Add multi-note selection support on mobile](https://github.com/johansan/notebook-navigator/issues/1292)
 
 ## Navigation
 
@@ -119,6 +123,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 ## Tasks
 
 - [Support for Global Filter tasks](https://github.com/johansan/notebook-navigator/issues/972)
+- [Enhanced tasks](https://github.com/johansan/notebook-navigator/issues/1296)
 
 ## File List
 
