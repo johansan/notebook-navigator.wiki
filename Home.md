@@ -57,6 +57,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Allow moving of toolbar buttons](https://github.com/johansan/notebook-navigator/issues/863)
 - [Folder's colors for light and dark mode](https://github.com/johansan/notebook-navigator/issues/1264)
 - [Text Colour and Icon Colour Independence](https://github.com/johansan/notebook-navigator/issues/1300)
+- [Different sizes for Navigation banner (full width, small circle, etc)](https://github.com/johansan/notebook-navigator/issues/1297)
 
 ## Mobile
 
