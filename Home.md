@@ -1,5 +1,5 @@
 
-Updated June 27, 2026
+Updated July 8, 2026
 
 # Index
 
@@ -148,6 +148,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Show selected note count during multi-select](https://github.com/johansan/notebook-navigator/issues/1205)
 - [Uniform thumbnails — custom aspect ratio and same size always](https://github.com/johansan/notebook-navigator/issues/1242)
 - [File Stacks / Stackable Notes](https://github.com/johansan/notebook-navigator/issues/1236)
+- [Companion file nesting in the list pane (Scrivener-style document grouping)](https://github.com/johansan/notebook-navigator/issues/1329)
 
 ## Files
 
