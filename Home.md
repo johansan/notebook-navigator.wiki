@@ -1,5 +1,5 @@
 
-Updated July 8, 2026
+Updated July 27, 2026
 
 # Index
 
@@ -225,3 +225,4 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Supercharged Links plugin compatibility](https://github.com/johansan/notebook-navigator/issues/91)
 - [Allow custom scripts to be ran on folder rename](https://github.com/johansan/notebook-navigator/issues/570)
 - [Support 'Advanced Canvas' Tags](https://github.com/johansan/notebook-navigator/issues/616)
+- [Add URI scheme for automation](https://github.com/johansan/notebook-navigator/issues/1389)
