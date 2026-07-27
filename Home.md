@@ -200,6 +200,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 ## Calendar
 
 - [Allow calendar to be displayed above the navigation pane instead of below](https://github.com/johansan/notebook-navigator/issues/853)
+- [UI buttons to change visible size and views (months/weeks)](https://github.com/johansan/notebook-navigator/issues/1383)
 
 ## Keyboard & Commands
 
