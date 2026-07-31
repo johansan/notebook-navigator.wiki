@@ -1,5 +1,5 @@
 
-Updated July 27, 2026
+Updated July 31, 2026
 
 # Index
 
@@ -81,6 +81,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 - [Add groups to shortcuts](https://github.com/johansan/notebook-navigator/issues/726)
 - [Sync recent files between mobile and desktop](https://github.com/johansan/notebook-navigator/issues/697)
 - [ Quick Access menu to Shortcut Notes](https://github.com/johansan/notebook-navigator/issues/941)
+- [Add new "Filters" section (like the shortcuts)](https://github.com/johansan/notebook-navigator/issues/1396)
 
 ## Folders
 
