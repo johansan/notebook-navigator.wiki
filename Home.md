@@ -1,5 +1,5 @@
 
-Updated July 31, 2026
+Updated August 4, 2026
 
 # Index
 
@@ -51,7 +51,6 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 
 ## Customization
 
-- [Make text font size themable](https://github.com/johansan/notebook-navigator/issues/230)
 - [Add Obsidian theme colors to color picker](https://github.com/johansan/notebook-navigator/issues/685)
 - [Ability to tailor context menu](https://github.com/johansan/notebook-navigator/issues/591)
 - [Allow moving of toolbar buttons](https://github.com/johansan/notebook-navigator/issues/863)
@@ -66,13 +65,13 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 ## Navigation
 
 - [Flip dual panel layout (folder pane on right)](https://github.com/johansan/notebook-navigator/issues/85)
-- [Auto-hide list pane when clicking main view](https://github.com/johansan/notebook-navigator/issues/246)
+- [Vertically Aligned Panes](https://github.com/johansan/notebook-navigator/issues/246)
+- [Optional three-column layout: keep Navigation Pane in the sidebar and split out the List Pane](https://github.com/johansan/notebook-navigator/issues/1413)
 - [Dynamic banner from note/folder property](https://github.com/johansan/notebook-navigator/issues/427)
 - [Command to toggle banner on/off](https://github.com/johansan/notebook-navigator/issues/432)
 - [Back and forward button anywhere on the navigator panel](https://github.com/johansan/notebook-navigator/issues/481)
 - [Optional section showing currently open notes](https://github.com/johansan/notebook-navigator/issues/381)
-- [Undo move and tag changes with Ctrl+Z](https://github.com/johansan/notebook-navigator/issues/223)
--  [Add commands for Back and Forward](https://github.com/johansan/notebook-navigator/issues/976)
+- [Add commands for Back and Forward](https://github.com/johansan/notebook-navigator/issues/976)
 - [Always reveal the selected folder when clicking notes in list pane](https://github.com/johansan/notebook-navigator/issues/1130)
 
 ## Shortcuts & Recent Files
@@ -85,11 +84,9 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 
 ## Folders
 
-- [Multi-select support for folders](https://github.com/johansan/notebook-navigator/issues/291)
 - [Support for pinning subfolders to the top in folders](https://github.com/johansan/notebook-navigator/issues/928)
 - [Color-based folder filtering system](https://github.com/johansan/notebook-navigator/issues/292)
 - [Search/filter folders in navigation pane](https://github.com/johansan/notebook-navigator/issues/293)
-- [Hover over folder to search contents](https://github.com/johansan/notebook-navigator/issues/745)
 - [Custom Folder Styling Based on Substring Rules](https://github.com/johansan/notebook-navigator/issues/816)
 - [Custom Folder Icons Based on Substring Rules](https://github.com/johansan/notebook-navigator/issues/815)
 - [Add command: Duplicate folder](https://github.com/johansan/notebook-navigator/issues/441)
@@ -121,7 +118,6 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 ## Properties
 
 - [Bulk Rename / Replace Property Values Across Notes](https://github.com/johansan/notebook-navigator/issues/945)
-- [Formatting for property values/datetime in the list pane](https://github.com/johansan/notebook-navigator/issues/1273) - Need Obsidian to expose app.metadataCache.app.metadataTypeManager.types for plugins
 
 ## Tasks
 
