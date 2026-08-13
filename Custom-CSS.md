@@ -1,5 +1,13 @@
 # Theme tips
 
+## Show fade-animation on mouse hover over pane divider (like Obsidian default UI)
+
+```
+.nn-resize-handle {
+    transition: all 200ms ease-in-out;
+}
+```
+
 ## Make Notebook Navigator backgrounds transparent
 
 Copy this to your obsidian.css file and enable "Settings > Appearance > Translucent window" in Obsidian for transparent background.
