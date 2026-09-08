@@ -1,5 +1,11 @@
 # Theme tips
 
+## Hide icons in file tags
+
+```
+.nn-file-pill-inline-icon { display: none; }
+```
+
 ## Show fade-animation on mouse hover over pane divider (like Obsidian default UI)
 
 ```
