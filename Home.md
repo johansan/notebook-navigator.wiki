@@ -1,5 +1,5 @@
 
-Updated August 4, 2026
+Updated September 18, 2026
 
 # Index
 
@@ -198,6 +198,7 @@ Notebook Navigator is actively maintained and changes quickly. If you plan to sp
 
 - [Allow calendar to be displayed above the navigation pane instead of below](https://github.com/johansan/notebook-navigator/issues/853)
 - [UI buttons to change visible size and views (months/weeks)](https://github.com/johansan/notebook-navigator/issues/1383)
+- [Show quarter calendar in right sidebar](https://github.com/johansan/notebook-navigator/issues/1507)
 
 ## Keyboard & Commands
 
