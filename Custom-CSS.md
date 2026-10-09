@@ -1,5 +1,15 @@
 # Theme tips
 
+## Hide the MarkdownPoint banner in settings
+
+Hides the MarkdownPoint banner on the Notebook Navigator settings page, both at the top and further down the page.
+
+```
+.setting-group.nn-markdownpoint-group {
+    display: none;
+}
+```
+
 ## Hide icons in file tags
 
 ```
